@@ -7,3 +7,10 @@ DOMAIN,ap1.wuyti.top
 #panda pt站
 DOMAIN,pandapt.net
 
+#反代线路
+DOMAIN,926934.cc.cd
+DOMAIN,fandai.926934.xyz
+DOMAIN,emby.926934.xyz
+
+#需要直连的
+DOMAIN,edge.microsoft.com
