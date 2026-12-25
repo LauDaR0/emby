@@ -262,6 +262,7 @@ DOMAIN,sg-proxy.gxwplay.com
 
 #Monta HD
 DOMAIN,ca.montahd.com
+DOMAIN,us.montahd.com
 
 #常温西瓜
 DOMAIN,www.yuntv.de
@@ -320,6 +321,30 @@ DOMAIN,auto.dqx99999.shop
 
 #rex模块
 DOMAIN,chigua.com
+DOMAIN,workers.dev
 
 #鸡窝
 DOMAIN,stream-1.sadchicktv.com
+
+#终点站
+DOMAIN,c.emby.wtf
+
+#乐蛙
+DOMAIN,emby.taotu.ink
+
+#Hualu
+DOMAIN,xiangshechulai.zhyu.de
+
+#Youno Air
+DOMAIN,site.younoair.de
+
+#臻影
+DOMAIN,fd1.kingemby.xyz
+
+#予初
+DOMAIN,yuchu.tv
+
+#茶百道
+DOMAIN,caedeg.chapanda.site
+DOMAIN,usedeg.chapanda.site
+DOMAIN,deedeg.chapanda.site
