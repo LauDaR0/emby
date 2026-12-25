@@ -1,15 +1,11 @@
-#emby分流规则总
+#emby分流规则总（全直连测试，与zhilian一致）
 
-# ===== 直连节点 =====
-
-#emby直连
+#桃子
+DOMAIN,embymv.cc
 
 #西瓜
 DOMAIN,us.chilledmelon.com
 DOMAIN,us.697758.xyz
-
-#叔服
-DOMAIN,emby.shufu.club
 
 #特卡
 DOMAIN,emby.carlos.trade
@@ -23,9 +19,6 @@ DOMAIN,emby.jingzhe.pro
 
 #豆瓣
 DOMAIN,onatoshi.114514.quest
-
-#Shrek
-DOMAIN,public.shrekmedia.org
 
 #nya
 DOMAIN,emby.bangumi.ca
@@ -60,7 +53,6 @@ DOMAIN,link01.okemby.org
 #404
 DOMAIN,doki.olivoo.org
 DOMAIN,lite.olivoo.org
-DOMAIN,vffff.vvprovip.top
 
 #ETFLIX
 DOMAIN,goemby.entertang.work
@@ -82,23 +74,9 @@ DOMAIN,faemby.vip
 DOMAIN,wp.lyezi.cc
 DOMAIN,yp.lyezi.cc
 
-#鲲鹏
-DOMAIN,emby.rochub.xyz
-DOMAIN,emby.cf.rochub.xyz
-
-#We
-DOMAIN,a.wedg.top
-DOMAIN,cmcc.wedg.top
-DOMAIN,us.wedg.top
-DOMAIN,cf.wedg.top
-DOMAIN,tt.wedg.top
-
 #鸡窝    
 DOMAIN,emby.sadchicktv.com
 DOMAIN,emby2.sadchicktv.com
-
-#小虾米
-DOMAIN,emby.kingemby.xyz
 
 #cc
 DOMAIN,ccemby.eu.org
@@ -113,11 +91,6 @@ DOMAIN,embya.yusen.cyou
 DOMAIN,emby.yusen.cc.cd
 DOMAIN,13.yusen.cyou
 
-#二楼
-DOMAIN,emby.huangmin.cc.cd
-DOMAIN,emby2.huangmin.cc.cd
-DOMAIN,2l.585820.xyz
-
 #宸澄
 DOMAIN,embycc.wybcs.work
 
@@ -128,13 +101,14 @@ DOMAIN,emby.tbag.qzz.io
 #宸宇
 DOMAIN,hk2.dylan.xin
 DOMAIN,media.dylan.xin
+
+#乐呵(香港直连线路)
+DOMAIN,tengotv.cc.cd
+
 #乐观
 DOMAIN,emby.dijia.de
 DOMAIN,yxrkemby.haosao.de
 DOMAIN,emby.haosao.de
-
-#青柠
-DOMAIN,yty675hj45.nms267.top
 
 #BDL
 DOMAIN,bdl-in.ccwu.cc
@@ -150,7 +124,10 @@ DOMAIN,大厨永远的神.ibukifuko.tech
 #mygo
 DOMAIN,mygo.agagag.eu.org
 DOMAIN,mygo2.agagag.eu.org
-DOMAIN,mygo3.agagag.eu.org
+
+#常温西瓜
+DOMAIN,www.yuntv.de
+DOMAIN,xg.yuntv.de
 
 #折纸
 DOMAIN,xzxz.origamiart.fun
@@ -159,7 +136,11 @@ DOMAIN,cdn.origamiart.fun
 #龟仙屋直连线路
 DOMAIN,zxngw-direct.gxwplay.top
 
-# ===== 代理节点 =====
+#光影直连线路
+DOMAIN,cdn.aurx.top
+
+#叔服
+DOMAIN,emby.shufu.club
 
 #探花
 DOMAIN,tanhuatv.site
@@ -170,9 +151,6 @@ DOMAIN,emby.heisi.org
 #非越
 DOMAIN,cf.sfcj.org
 DOMAIN,media.emby.pro
-
-#桃子
-DOMAIN,embymv.cc
 
 #cc
 DOMAIN,cc.coemn.com
@@ -252,9 +230,6 @@ DOMAIN,ask.ash.yt
 DOMAIN,xying1314.xyz
 DOMAIN,xying.de
 
-#影迹
-DOMAIN,cf.aixj.de
-
 #织象
 DOMAIN,watch.vegatela.com
 
@@ -267,7 +242,6 @@ DOMAIN,emby.nas.edu.kg
 
 #猫窝  
 DOMAIN,mwgy.stieff.uk
-DOMAIN,emby.maoy.de
 
 #飞越彩虹
 DOMAIN,fych.feiyue.lol
@@ -275,40 +249,23 @@ DOMAIN,fych.feiyue.lol
 #edge
 DOMAIN,emby.staryuki.com
 
-#乐呵
-DOMAIN,tengotv.cc.cd
-
-
 #帝
 DOMAIN,emby.di0.uk
 
 #龟仙屋
 DOMAIN,us-proxy.gxwplay.com
-DOMAIN,eu-proxy.gxwplay.com
 DOMAIN,media-proxy.gxwplay.com
+DOMAIN,eu-proxy.gxwplay.com
 DOMAIN,sg-proxy.gxwplay.com
 
-#哇哇叫
-DOMAIN,emby.wawajiao.cc.cd
-
 #Monta HD
-DOMAIN,play.eoos.top
 DOMAIN,ca.montahd.com
-
-#茶百道
-DOMAIN,live.chapanda.sbs
-DOMAIN,live.chapanda.site
-
-#常温西瓜
-DOMAIN,www.yuntv.de
-DOMAIN,xg.yuntv.de
 
 #合欢宗
 DOMAIN,ebjh.siyouyun.eu.org
 
-#光影
+#光影 
 DOMAIN,emby.aurx.top
-DOMAIN,cdn.aurx.top
 
 #风月阁
 DOMAIN,emby.hellohk.me
@@ -325,11 +282,12 @@ DOMAIN,bocchi.bilibili-danmu.uk
 DOMAIN,dm.liuuu.top
 DOMAIN,dmk.liuuu.top
 
-#hg 
-DOMAIN,111660.xyz
-DOMAIN,hgemby.qzz.io
-DOMAIN,111848.xyz
-DOMAIN,hgemby.帝acg.xyz
+#rex模块
+DOMAIN,chigua.com
+DOMAIN,workers.dev
+
+#流光画廊
+DOMAIN,auto.dqx99999.shop
 
 #这只猫
 DOMAIN,eb.zzm.li
@@ -341,6 +299,15 @@ DOMAIN,emby.barrybarry.top
 #怎么回事
 DOMAIN,emby-cf.suil.dpdns.org
 DOMAIN,emby-media.suil.dpdns.org
+
+#potdot
+DOMAIN,eco.potdot.de
+
+#青柠
+DOMAIN,yty675hj45.nms267.top
+
+#mygo
+DOMAIN,mygo3.agagag.eu.org
 
 #mohd
 DOMAIN,vv.montahd.com
@@ -354,14 +321,31 @@ DOMAIN,emby.nonx.eu.cc
 #营养快线
 DOMAIN,yykx.top
 
-#potdot
-DOMAIN,eco.potdot.de
-
-#流光画廊
-DOMAIN,auto.dqx99999.shop
-
-#rex模块
-DOMAIN,chigua.com
-
 #鸡窝
 DOMAIN,stream-1.sadchicktv.com
+
+#终点站
+DOMAIN,c.emby.wtf
+
+#乐蛙
+DOMAIN,emby.taotu.ink
+
+#Hualu
+DOMAIN,xiangshechulai.zhyu.de
+
+#Youno Air
+DOMAIN,site.younoair.de
+
+#臻影
+DOMAIN,fd1.kingemby.xyz
+
+#予初
+DOMAIN,yuchu.tv
+
+#Monta
+DOMAIN,us.montahd.com
+
+#茶百道
+DOMAIN,caedeg.chapanda.site
+DOMAIN,usedeg.chapanda.site
+DOMAIN,deedeg.chapanda.site
