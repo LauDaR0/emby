@@ -41,6 +41,7 @@ DOMAIN,emby-npo.hohai.eu.org
 #月饼
 DOMAIN,emby.my
 DOMAIN,speedtest-babybus.apple-cdn.net
+DOMAIN,proxyz-c12d559e06d0bf7f.louyumingdeshizhu.com
 
 #佬友记
 DOMAIN,lyj.ysz.dpdns.org
@@ -92,10 +93,6 @@ DOMAIN,us.wedg.top
 DOMAIN,cf.wedg.top
 DOMAIN,tt.wedg.top
 
-#折纸
-DOMAIN,cdn.zhezhi.art
-DOMAIN,emby101.origamiart.uk
-
 #鸡窝    
 DOMAIN,emby.sadchicktv.com
 DOMAIN,emby2.sadchicktv.com
@@ -128,9 +125,6 @@ DOMAIN,embycc.wybcs.work
 DOMAIN,tbagemby.tbag.dpdns.org
 DOMAIN,emby.tbag.qzz.io
 
-#流影社
-DOMAIN,awsjp.panelio.org
-
 #宸宇
 DOMAIN,hk2.dylan.xin
 DOMAIN,media.dylan.xin
@@ -157,6 +151,13 @@ DOMAIN,大厨永远的神.ibukifuko.tech
 DOMAIN,mygo.agagag.eu.org
 DOMAIN,mygo2.agagag.eu.org
 DOMAIN,mygo3.agagag.eu.org
+
+#折纸
+DOMAIN,xzxz.origamiart.fun
+DOMAIN,cdn.origamiart.fun
+
+#龟仙屋直连线路
+DOMAIN,zxngw-direct.gxwplay.top
 
 # ===== 代理节点 =====
 
@@ -239,9 +240,6 @@ DOMAIN,stream-1.miraiemby.com
 DOMAIN,mi.miraiemby.com
 DOMAIN,vip1.miraiemby.com
 
-#流影社
-DOMAIN,lyslite.panelio.org
-
 #牛逼
 DOMAIN,772111.xyz
 DOMAIN,us.772111.xyz
@@ -249,9 +247,6 @@ DOMAIN,ltx.niubi.us.kg
 
 #ask
 DOMAIN,ask.ash.yt
-
-#泥嚎
-DOMAIN,emby.23333334.xyz
 
 #星影
 DOMAIN,xying1314.xyz
@@ -289,6 +284,9 @@ DOMAIN,emby.di0.uk
 
 #龟仙屋
 DOMAIN,us-proxy.gxwplay.com
+DOMAIN,eu-proxy.gxwplay.com
+DOMAIN,media-proxy.gxwplay.com
+DOMAIN,sg-proxy.gxwplay.com
 
 #哇哇叫
 DOMAIN,emby.wawajiao.cc.cd
@@ -337,9 +335,6 @@ DOMAIN,hgemby.帝acg.xyz
 DOMAIN,eb.zzm.li
 DOMAIN,vipdc.covh.eu.org
 
-#9527
-DOMAIN,fmao.eu.org
-
 #海豚  
 DOMAIN,emby.barrybarry.top
 
@@ -356,5 +351,14 @@ DOMAIN,cf.imetyou.top
 #NON
 DOMAIN,emby.nonx.eu.cc
 
-#营养快钱
+#营养快线
 DOMAIN,yykx.top
+
+#potdot
+DOMAIN,eco.potdot.de
+
+#流光画廊
+DOMAIN,auto.dqx99999.shop
+
+#rex模块
+DOMAIN,chigua.com
