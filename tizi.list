@@ -1,3 +1,7 @@
 #全直连测试中 2026-12-26
 #原梯子域名已全部移入zhilian.list，备份见本地
 #播放不了的再逐个移回这里
+
+#rex模块
+DOMAIN,chigua.com
+DOMAIN,workers.dev
