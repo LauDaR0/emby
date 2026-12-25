@@ -24,9 +24,6 @@ DOMAIN,emby.jingzhe.pro
 #豆瓣
 DOMAIN,onatoshi.114514.quest
 
-#Shrek
-DOMAIN,public.shrekmedia.org
-
 #nya
 DOMAIN,emby.bangumi.ca
 DOMAIN,ap-cn01.emby.bangumi.ca
@@ -60,7 +57,6 @@ DOMAIN,link01.okemby.org
 #404
 DOMAIN,doki.olivoo.org
 DOMAIN,lite.olivoo.org
-DOMAIN,vffff.vvprovip.top
 
 #ETFLIX
 DOMAIN,goemby.entertang.work
@@ -82,23 +78,9 @@ DOMAIN,faemby.vip
 DOMAIN,wp.lyezi.cc
 DOMAIN,yp.lyezi.cc
 
-#鲲鹏
-DOMAIN,emby.rochub.xyz
-DOMAIN,emby.cf.rochub.xyz
-
-#We
-DOMAIN,a.wedg.top
-DOMAIN,cmcc.wedg.top
-DOMAIN,us.wedg.top
-DOMAIN,cf.wedg.top
-DOMAIN,tt.wedg.top
-
 #鸡窝    
 DOMAIN,emby.sadchicktv.com
 DOMAIN,emby2.sadchicktv.com
-
-#小虾米
-DOMAIN,emby.kingemby.xyz
 
 #cc
 DOMAIN,ccemby.eu.org
@@ -112,11 +94,6 @@ DOMAIN,emby.yusen.us.ci
 DOMAIN,embya.yusen.cyou
 DOMAIN,emby.yusen.cc.cd
 DOMAIN,13.yusen.cyou
-
-#二楼
-DOMAIN,emby.huangmin.cc.cd
-DOMAIN,emby2.huangmin.cc.cd
-DOMAIN,2l.585820.xyz
 
 #宸澄
 DOMAIN,embycc.wybcs.work
@@ -252,9 +229,6 @@ DOMAIN,ask.ash.yt
 DOMAIN,xying1314.xyz
 DOMAIN,xying.de
 
-#影迹
-DOMAIN,cf.aixj.de
-
 #织象
 DOMAIN,watch.vegatela.com
 
@@ -267,7 +241,6 @@ DOMAIN,emby.nas.edu.kg
 
 #猫窝  
 DOMAIN,mwgy.stieff.uk
-DOMAIN,emby.maoy.de
 
 #飞越彩虹
 DOMAIN,fych.feiyue.lol
@@ -278,7 +251,6 @@ DOMAIN,emby.staryuki.com
 #乐呵
 DOMAIN,tengotv.cc.cd
 
-
 #帝
 DOMAIN,emby.di0.uk
 
@@ -288,16 +260,8 @@ DOMAIN,eu-proxy.gxwplay.com
 DOMAIN,media-proxy.gxwplay.com
 DOMAIN,sg-proxy.gxwplay.com
 
-#哇哇叫
-DOMAIN,emby.wawajiao.cc.cd
-
 #Monta HD
-DOMAIN,play.eoos.top
 DOMAIN,ca.montahd.com
-
-#茶百道
-DOMAIN,live.chapanda.sbs
-DOMAIN,live.chapanda.site
 
 #常温西瓜
 DOMAIN,www.yuntv.de
@@ -324,12 +288,6 @@ DOMAIN,www.2019102.xyz
 DOMAIN,bocchi.bilibili-danmu.uk
 DOMAIN,dm.liuuu.top
 DOMAIN,dmk.liuuu.top
-
-#hg 
-DOMAIN,111660.xyz
-DOMAIN,hgemby.qzz.io
-DOMAIN,111848.xyz
-DOMAIN,hgemby.帝acg.xyz
 
 #这只猫
 DOMAIN,eb.zzm.li
