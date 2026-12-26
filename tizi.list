@@ -36,3 +36,5 @@ DOMAIN,play1.nebula-media.org
 #织象(主域名watch.vegatela.com,播放edge.vegatela.com子域名,直连播不动改挂梯,后缀匹配)
 DOMAIN-SUFFIX,vegatela.com
 
+#狗服(直连播不动改挂梯)
+DOMAIN,lite.saturdayent.top
