@@ -3,8 +3,8 @@
 #桃子
 DOMAIN,embymv.cc
 
-#西瓜
-DOMAIN,us.chilledmelon.com
+#冰镇西瓜(主域名us.chilledmelon.com直连,另有us.697758.xyz域名,后缀匹配直连)
+DOMAIN-SUFFIX,chilledmelon.com
 DOMAIN,us.697758.xyz
 
 #特卡
