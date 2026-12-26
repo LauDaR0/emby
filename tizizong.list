@@ -159,8 +159,8 @@ DOMAIN,m.wenjian.de
 DOMAIN,emby.nebula-media.org
 DOMAIN,emby-cdn1.nebula-media.org
 
-#临境
-DOMAIN,emby.liminalnet.com
+#临境(新主域名one.liminalnet.com挂梯,旧域名emby.liminalnet.com已删)
+DOMAIN,one.liminalnet.com
 
 #playz
 DOMAIN,playz.panelio.org
