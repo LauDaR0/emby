@@ -46,9 +46,8 @@ DOMAIN,saodu6.cn
 DOMAIN,5165163.xyz
 DOMAIN,ty302.saodu.wang
 
-#OKemby
-DOMAIN,link00.okemby.org
-DOMAIN,link01.okemby.org
+#OK(主域名link00.okemby.org直连,另有link01.okemby.org子域名,后缀匹配直连)
+DOMAIN-SUFFIX,okemby.org
 
 #404
 DOMAIN,doki.olivoo.org
