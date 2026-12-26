@@ -261,8 +261,8 @@ DOMAIN-SUFFIX,chapanda.site
 #挂壁
 DOMAIN,emby.guabitv.online
 
-#营养快线
-DOMAIN,yykx.top
+#营养快线(主域名yykx.top直连,播放子域名后缀匹配直连)
+DOMAIN-SUFFIX,yykx.top
 
 #游骑兵CF
 DOMAIN,emby666.alien666.de5.net
