@@ -303,8 +303,8 @@ DOMAIN,emby.taotu.ink
 #Hualu
 DOMAIN,xiangshechulai.zhyu.de
 
-#Youno Air
-DOMAIN,site.younoair.de
+#Youno Air(主域名site.younoair.de直连,后缀匹配直连;播放走r2.cloudflarestorage.com后缀挂梯,见tizi)
+DOMAIN-SUFFIX,younoair.de
 
 #臻影
 DOMAIN,fd1.kingemby.xyz
