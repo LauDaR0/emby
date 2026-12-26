@@ -177,8 +177,10 @@ DOMAIN,nay.007.us.kg
 #MSKY
 DOMAIN,gcf.betop.uk
 
-#乐队
+#乐队(主域名genshin.biliblili.uk挂梯,大陆优化l5okyats-2lruf01f.biliblili.uk后缀匹配挂梯;电信bilibili.43992026.xyz/移动优化V6 bilibiliv6.43992026.xyz后缀匹配挂梯,四条线路全挂梯)
 DOMAIN,genshin.biliblili.uk
+DOMAIN-SUFFIX,biliblili.uk
+DOMAIN-SUFFIX,43992026.xyz
 
 #周三晚
 DOMAIN,thxnk.cc

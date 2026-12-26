@@ -45,8 +45,10 @@ DOMAIN,us.montahd.com
 #守候(主域名lite.cn2gias.uk直连进不去改挂梯)
 DOMAIN,lite.cn2gias.uk
 
-#乐队(主域名genshin.biliblili.uk直连无播放流量改挂梯)
+#乐队(主域名genshin.biliblili.uk挂梯,大陆优化l5okyats-2lruf01f.biliblili.uk后缀匹配挂梯;电信bilibili.43992026.xyz/移动优化V6 bilibiliv6.43992026.xyz后缀匹配挂梯,四条线路全挂梯)
 DOMAIN,genshin.biliblili.uk
+DOMAIN-SUFFIX,biliblili.uk
+DOMAIN-SUFFIX,43992026.xyz
 
 #临境(新主域名one.liminalnet.com挂梯,旧域名emby.liminalnet.com已删)
 DOMAIN,one.liminalnet.com
