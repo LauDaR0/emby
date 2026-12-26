@@ -140,7 +140,7 @@ DOMAIN,cdn.aurx.top
 DOMAIN,emby.shufu.club
 
 #探花
-DOMAIN,tanhuatv.site
+DOMAIN-SUFFIX,tanhuatv.site
 
 #非越
 DOMAIN,cf.sfcj.org
