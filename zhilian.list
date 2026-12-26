@@ -258,8 +258,8 @@ DOMAIN,auto.dqx99999.shop
 DOMAIN,eb.zzm.li
 DOMAIN,vipdc.covh.eu.org
 
-#海豚  
-DOMAIN,emby.barrybarry.top
+#海豚(主域名emby.barrybarry.top直连,后缀匹配直连)
+DOMAIN-SUFFIX,barrybarry.top
 
 #potdot
 DOMAIN,eco.potdot.de
