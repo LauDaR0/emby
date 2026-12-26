@@ -26,11 +26,8 @@ DOMAIN,emby.bangumi.ca
 DOMAIN,ap-cn01.emby.bangumi.ca
 DOMAIN,ap-cn02.emby.bangumi.ca
 
-#HOHAI
-DOMAIN,emby.hohai.eu.org
-
-#HOHAI
-DOMAIN,emby-npo.hohai.eu.org
+#HOHAI(主域名emby-npo.hohai.eu.org直连,另有emby.hohai.eu.org子域名,后缀匹配直连)
+DOMAIN-SUFFIX,hohai.eu.org
 
 #月饼
 DOMAIN,emby.my
