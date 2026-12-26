@@ -11,8 +11,9 @@ DOMAIN,us.697758.xyz
 DOMAIN,emby.carlos.trade
 DOMAIN,cf.carlos.trade
 
-#起点站
+#起点站(主域名test.28.al直连,另有aemby.de域名,后缀匹配直连)
 DOMAIN,test.28.al
+DOMAIN-SUFFIX,aemby.de
 
 #惊蛰
 DOMAIN,emby.jingzhe.pro
