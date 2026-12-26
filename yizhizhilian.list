@@ -5,6 +5,9 @@ DOMAIN,api.mibook.top
 DOMAIN,ap1.wuyti.top
 DOMAIN,pa.wuyti.top
 
+#墨音
+DOMAIN-SUFFIX,moyin.cc
+
 #panda pt站
 DOMAIN,pandapt.net
 
