@@ -143,9 +143,8 @@ DOMAIN-SUFFIX,tanhuatv.site
 
 #非越
 DOMAIN,cf.sfcj.org
-
-#星云播放流(主域名emby.nebula-media.org挂梯,播放走media.emby.pro直连)
 DOMAIN,media.emby.pro
+
 
 #cc
 DOMAIN,cc.coemn.com
