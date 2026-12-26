@@ -236,7 +236,7 @@ DOMAIN,media-proxy.gxwplay.com
 DOMAIN,eu-proxy.gxwplay.com
 DOMAIN,sg-proxy.gxwplay.com
 
-#Monta HD
+#Monta CA(ca.montahd.com直连播得动,US线路us.montahd.com直连不好已移tizi挂梯)
 DOMAIN,ca.montahd.com
 
 #合欢宗
@@ -310,7 +310,6 @@ DOMAIN,fd1.kingemby.xyz
 DOMAIN,yuchu.tv
 
 #Monta
-DOMAIN,us.montahd.com
 
 #茶百道
 DOMAIN,caedeg.chapanda.site
