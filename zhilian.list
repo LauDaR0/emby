@@ -46,9 +46,8 @@ DOMAIN,ty302.saodu.wang
 #OK(主域名link00.okemby.org直连,另有link01.okemby.org子域名,后缀匹配直连)
 DOMAIN-SUFFIX,okemby.org
 
-#404
-DOMAIN,doki.olivoo.org
-DOMAIN,lite.olivoo.org
+#404(主域名doki.olivoo.org直连,另有lite.olivoo.org子域名,后缀匹配直连)
+DOMAIN-SUFFIX,olivoo.org
 
 #ETFLIX
 DOMAIN,goemby.entertang.work
