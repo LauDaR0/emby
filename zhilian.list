@@ -95,9 +95,8 @@ DOMAIN-SUFFIX,wybcs.work
 DOMAIN,tbagemby.tbag.dpdns.org
 DOMAIN,emby.tbag.qzz.io
 
-#宸宇
-DOMAIN,hk2.dylan.xin
-DOMAIN,media.dylan.xin
+#宸宇(主域名hk2.dylan.xin直连,播放media.dylan.xin,另有hk.dylan.xin子域名,后缀匹配直连)
+DOMAIN-SUFFIX,dylan.xin
 
 #乐呵(香港直连线路)
 DOMAIN,tengotv.cc.cd
