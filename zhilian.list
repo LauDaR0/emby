@@ -294,8 +294,8 @@ DOMAIN,xiangshechulai.zhyu.de
 #Youno Air
 DOMAIN,site.younoair.de
 
-#臻影
-DOMAIN,fd1.kingemby.xyz
+#臻影(主域名fd1.kingemby.xyz直连,后缀匹配直连)
+DOMAIN-SUFFIX,kingemby.xyz
 
 #予初
 DOMAIN,yuchu.tv
