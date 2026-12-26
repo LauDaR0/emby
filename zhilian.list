@@ -96,9 +96,8 @@ DOMAIN,emby2.5671234.xyz
 DOMAIN,mygo.agagag.eu.org
 DOMAIN,mygo2.agagag.eu.org
 
-#常温西瓜
-DOMAIN,www.yuntv.de
-DOMAIN,xg.yuntv.de
+#常温西瓜(主域名www.yuntv.de直连,另有xg.yuntv.de子域名,后缀匹配直连)
+DOMAIN-SUFFIX,yuntv.de
 
 #折纸(主域名xzxz.origamiart.fun直连,另有cdn.origamiart.fun子域名,后缀匹配直连)
 DOMAIN-SUFFIX,origamiart.fun
