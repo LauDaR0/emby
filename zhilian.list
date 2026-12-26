@@ -139,8 +139,8 @@ DOMAIN,yuanshen.help
 #飞了个喵
 DOMAIN,gy.meowfly.de
 
-#稳健
-DOMAIN,m.wenjian.de
+#稳健(主域名m.wenjian.de直连,另有dandan.wenjian.de子域名,后缀匹配直连)
+DOMAIN-SUFFIX,wenjian.de
 
 
 #playz
