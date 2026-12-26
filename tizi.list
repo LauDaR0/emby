@@ -3,6 +3,5 @@
 #播放不了的再逐个移回这里
 
 #rex模块
-DOMAIN,chigua.com
-DOMAIN,workers.dev
-
+DOMAIN-SUFFIX,chigua.com
+DOMAIN-SUFFIX,workers.dev
