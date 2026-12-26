@@ -214,8 +214,8 @@ DOMAIN,emby.nas.edu.kg
 #猫窝  
 DOMAIN,mwgy.stieff.uk
 
-#飞越彩虹
-DOMAIN,fych.feiyue.lol
+#飞越彩虹(主域名fych.feiyue.lol直连,后缀匹配直连)
+DOMAIN-SUFFIX,feiyue.lol
 
 
 #帝
