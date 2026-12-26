@@ -44,3 +44,6 @@ DOMAIN,us.montahd.com
 
 #守候(主域名lite.cn2gias.uk直连进不去改挂梯)
 DOMAIN,lite.cn2gias.uk
+
+#乐队(主域名genshin.biliblili.uk直连无播放流量改挂梯)
+DOMAIN,genshin.biliblili.uk
