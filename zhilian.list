@@ -303,10 +303,8 @@ DOMAIN,yuchu.tv
 
 #Monta
 
-#茶百道
-DOMAIN,caedeg.chapanda.site
-DOMAIN,usedeg.chapanda.site
-DOMAIN,deedeg.chapanda.site
+#茶百道(主域名caedeg.chapanda.site直连,另有usedeg/deedeg.chapanda.site子域名,后缀匹配直连)
+DOMAIN-SUFFIX,chapanda.site
 
 #挂壁
 DOMAIN,emby.guabitv.online
