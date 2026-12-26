@@ -122,9 +122,8 @@ DOMAIN,mygo2.agagag.eu.org
 DOMAIN,www.yuntv.de
 DOMAIN,xg.yuntv.de
 
-#折纸
-DOMAIN,xzxz.origamiart.fun
-DOMAIN,cdn.origamiart.fun
+#折纸(主域名xzxz.origamiart.fun直连,另有cdn.origamiart.fun子域名,后缀匹配直连)
+DOMAIN-SUFFIX,origamiart.fun
 
 #龟仙屋直连线路
 DOMAIN,zxngw-direct.gxwplay.top
