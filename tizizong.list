@@ -200,9 +200,9 @@ DOMAIN,ltx.niubi.us.kg
 #ask
 DOMAIN,ask.ash.yt
 
-#星影
-DOMAIN,xying1314.xyz
-DOMAIN,xying.de
+#星影(主域名xying1314.xyz直连打不开改挂梯,另有xying.de域名,后缀匹配挂梯)
+DOMAIN-SUFFIX,xying1314.xyz
+DOMAIN-SUFFIX,xying.de
 
 #织象
 DOMAIN,watch.vegatela.com

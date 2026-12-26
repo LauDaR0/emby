@@ -52,3 +52,7 @@ DOMAIN-SUFFIX,43992026.xyz
 
 #临境(新主域名one.liminalnet.com挂梯)
 DOMAIN,one.liminalnet.com
+
+#星影(主域名xying1314.xyz直连打不开改挂梯,另有xying.de域名,后缀匹配挂梯)
+DOMAIN-SUFFIX,xying1314.xyz
+DOMAIN-SUFFIX,xying.de
