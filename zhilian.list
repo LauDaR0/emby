@@ -1,5 +1,4 @@
 #emby直连（全直连测试 2026-12-26）
-
 #桃子
 DOMAIN,embymv.cc
 
@@ -38,7 +37,7 @@ DOMAIN,proxyz-c12d559e06d0bf7f.louyumingdeshizhu.com
 DOMAIN,lyj.ysz.dpdns.org
 DOMAIN,emby.605305.xyz
 
-#麦当劳  
+#麦当劳
 DOMAIN,saodu6.top
 DOMAIN,saodu6.cn
 DOMAIN,5165163.xyz
@@ -61,9 +60,6 @@ DOMAIN,video.emos.best
 DOMAIN,music.emos.best
 DOMAIN,abs.emos.best
 
-#二刺螈
-DOMAIN,default.cdn.bgp.yt
-
 #无拘
 DOMAIN,faemby.vip
 
@@ -77,19 +73,8 @@ DOMAIN-SUFFIX,sadchicktv.com
 #cc
 DOMAIN,ccemby.eu.org
 
-#予初
-DOMAIN,aaa.yusen6.ccwu.cc
-DOMAIN,emby.yusen.us.ci
-DOMAIN,embya.yusen.cyou
-DOMAIN,emby.yusen.cc.cd
-DOMAIN,13.yusen.cyou
-
 #宸澄(主域名embycc.wybcs.work直连,播放cd2.embycc.wybcs.work子域名,后缀匹配直连)
 DOMAIN-SUFFIX,wybcs.work
-
-#茶包
-DOMAIN,tbagemby.tbag.dpdns.org
-DOMAIN,emby.tbag.qzz.io
 
 #宸宇(主域名hk2.dylan.xin直连,播放media.dylan.xin,另有hk.dylan.xin子域名,后缀匹配直连)
 DOMAIN-SUFFIX,dylan.xin
@@ -137,11 +122,6 @@ DOMAIN-SUFFIX,tanhuatv.site
 
 #非越
 DOMAIN,cf.sfcj.org
-DOMAIN,media.emby.pro
-
-
-#cc
-DOMAIN,cc.coemn.com
 
 #云海互联
 DOMAIN,emby.oceancloud.asia
@@ -168,12 +148,6 @@ DOMAIN,emby.liminalnet.com
 #playz
 DOMAIN,playz.panelio.org
 
-#micU
-DOMAIN,media.micu.hk
-
-#ZOX
-DOMAIN,zoxfree.3767483.xyz
-
 #神秘礼物
 DOMAIN,gy.smlwmv.com
 
@@ -182,7 +156,6 @@ DOMAIN,nay.007.us.kg
 
 #MSKY
 DOMAIN,gcf.betop.uk
-
 
 #周三晚
 DOMAIN,thxnk.cc
@@ -198,20 +171,14 @@ DOMAIN,ask.ash.yt
 DOMAIN,xying1314.xyz
 DOMAIN,xying.de
 
-
 #步兵营
 DOMAIN,emby.111449.xyz
 
-#cookie
-DOMAIN,cookieadd.dpdns.org
-DOMAIN,emby.nas.edu.kg
-
-#猫窝  
+#猫窝
 DOMAIN,mwgy.stieff.uk
 
 #飞越彩虹(主域名fych.feiyue.lol直连,后缀匹配直连)
 DOMAIN-SUFFIX,feiyue.lol
-
 
 #帝
 DOMAIN,emby.di0.uk
@@ -228,7 +195,7 @@ DOMAIN,ca.montahd.com
 #合欢宗
 DOMAIN,ebjh.siyouyun.eu.org
 
-#光影 
+#光影
 DOMAIN,emby.aurx.top
 
 #风月阁
@@ -245,9 +212,6 @@ DOMAIN,www.2019102.xyz
 DOMAIN,bocchi.bilibili-danmu.uk
 DOMAIN,dm.liuuu.top
 DOMAIN,dmk.liuuu.top
-
-#流光画廊
-DOMAIN,auto.dqx99999.shop
 
 #这只猫
 DOMAIN,eb.zzm.li
@@ -274,7 +238,6 @@ DOMAIN,cf.imetyou.top
 #NON
 DOMAIN,emby.nonx.eu.cc
 
-
 #终点站
 DOMAIN,c.emby.wtf
 
@@ -294,7 +257,6 @@ DOMAIN-SUFFIX,kingemby.xyz
 DOMAIN,yuchu.tv
 
 #Monta
-
 #茶百道(主域名caedeg.chapanda.site直连,另有usedeg/deedeg.chapanda.site子域名,后缀匹配直连)
 DOMAIN-SUFFIX,chapanda.site
 

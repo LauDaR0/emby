@@ -1,9 +1,6 @@
 #emby分流规则总
-
 # ===== 直连节点 =====
-
 #emby直连
-
 #西瓜
 DOMAIN,us.chilledmelon.com
 DOMAIN,us.697758.xyz
@@ -44,7 +41,7 @@ DOMAIN,proxyz-c12d559e06d0bf7f.louyumingdeshizhu.com
 DOMAIN,lyj.ysz.dpdns.org
 DOMAIN,emby.605305.xyz
 
-#麦当劳  
+#麦当劳
 DOMAIN,saodu6.top
 DOMAIN,saodu6.cn
 DOMAIN,5165163.xyz
@@ -68,9 +65,6 @@ DOMAIN,video.emos.best
 DOMAIN,music.emos.best
 DOMAIN,abs.emos.best
 
-#二刺螈
-DOMAIN,default.cdn.bgp.yt
-
 #无拘
 DOMAIN,faemby.vip
 
@@ -78,7 +72,7 @@ DOMAIN,faemby.vip
 DOMAIN,wp.lyezi.cc
 DOMAIN,yp.lyezi.cc
 
-#鸡窝    
+#鸡窝
 DOMAIN,emby.sadchicktv.com
 DOMAIN,emby2.sadchicktv.com
 
@@ -88,23 +82,13 @@ DOMAIN,ccemby.eu.org
 #牛逼
 DOMAIN,cm.772111.xyz
 
-#予初
-DOMAIN,aaa.yusen6.ccwu.cc
-DOMAIN,emby.yusen.us.ci
-DOMAIN,embya.yusen.cyou
-DOMAIN,emby.yusen.cc.cd
-DOMAIN,13.yusen.cyou
-
 #宸澄
 DOMAIN,embycc.wybcs.work
-
-#茶包
-DOMAIN,tbagemby.tbag.dpdns.org
-DOMAIN,emby.tbag.qzz.io
 
 #宸宇
 DOMAIN,hk2.dylan.xin
 DOMAIN,media.dylan.xin
+
 #乐观
 DOMAIN,emby.dijia.de
 DOMAIN,yxrkemby.haosao.de
@@ -137,7 +121,6 @@ DOMAIN,cdn.origamiart.fun
 DOMAIN,zxngw-direct.gxwplay.top
 
 # ===== 代理节点 =====
-
 #探花
 DOMAIN,tanhuatv.site
 
@@ -146,13 +129,9 @@ DOMAIN,emby.heisi.org
 
 #非越
 DOMAIN,cf.sfcj.org
-DOMAIN,media.emby.pro
 
 #桃子
 DOMAIN,embymv.cc
-
-#cc
-DOMAIN,cc.coemn.com
 
 #云海互联
 DOMAIN,emby.oceancloud.asia
@@ -185,12 +164,6 @@ DOMAIN,emby.liminalnet.com
 
 #playz
 DOMAIN,playz.panelio.org
-
-#micU
-DOMAIN,media.micu.hk
-
-#ZOX
-DOMAIN,zoxfree.3767483.xyz
 
 #守候
 DOMAIN,lite.cn2gias.uk
@@ -235,11 +208,7 @@ DOMAIN,watch.vegatela.com
 #步兵营
 DOMAIN,emby.111449.xyz
 
-#cookie
-DOMAIN,cookieadd.dpdns.org
-DOMAIN,emby.nas.edu.kg
-
-#猫窝  
+#猫窝
 DOMAIN,mwgy.stieff.uk
 
 #飞越彩虹
@@ -294,7 +263,7 @@ DOMAIN,dmk.liuuu.top
 DOMAIN,eb.zzm.li
 DOMAIN,vipdc.covh.eu.org
 
-#海豚  
+#海豚
 DOMAIN,emby.barrybarry.top
 
 #怎么回事
@@ -315,9 +284,6 @@ DOMAIN,yykx.top
 
 #potdot
 DOMAIN,eco.potdot.de
-
-#流光画廊
-DOMAIN,auto.dqx99999.shop
 
 #rex模块
 DOMAIN,chigua.com
