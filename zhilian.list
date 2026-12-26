@@ -134,8 +134,8 @@ DOMAIN,emby.younoyes.com
 DOMAIN,ciallo.party
 DOMAIN,yuanshen.help
 
-#飞了个喵
-DOMAIN,gy.meowfly.de
+#飞喵(主域名gy.meowfly.de直连,播放子域名后缀匹配直连)
+DOMAIN-SUFFIX,meowfly.de
 
 #稳健(主域名m.wenjian.de直连,另有dandan.wenjian.de子域名,后缀匹配直连)
 DOMAIN-SUFFIX,wenjian.de
