@@ -62,9 +62,8 @@ DOMAIN,abs.emos.best
 #无拘
 DOMAIN,faemby.vip
 
-#叶子
-DOMAIN,wp.lyezi.cc
-DOMAIN,yp.lyezi.cc
+#叶子(主域名wp.lyezi.cc直连,另有yp.lyezi.cc子域名,后缀匹配直连)
+DOMAIN-SUFFIX,lyezi.cc
 
 #鸡窝(主域名emby.sadchicktv.com直连,播放stream-1.sadchicktv.com,另有emby2.sadchicktv.com子域名,后缀匹配直连)
 DOMAIN-SUFFIX,sadchicktv.com
