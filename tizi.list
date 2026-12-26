@@ -32,3 +32,6 @@ DOMAIN,u.5671234.xyz
 DOMAIN,emby.nebula-media.org
 DOMAIN,emby-cdn1.nebula-media.org
 DOMAIN,play1.nebula-media.org
+
+#织象(主域名watch.vegatela.com,播放edge.vegatela.com子域名,直连播不动改挂梯,后缀匹配)
+DOMAIN-SUFFIX,vegatela.com

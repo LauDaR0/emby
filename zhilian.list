@@ -216,8 +216,6 @@ DOMAIN,ask.ash.yt
 DOMAIN,xying1314.xyz
 DOMAIN,xying.de
 
-#织象(主域名watch.vegatela.com直连,播放edge.vegatela.com子域名,后缀匹配直连)
-DOMAIN-SUFFIX,vegatela.com
 
 #步兵营
 DOMAIN,emby.111449.xyz
