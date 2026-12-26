@@ -197,12 +197,8 @@ DOMAIN,genshin.biliblili.uk
 #周三晚
 DOMAIN,thxnk.cc
 
-#mirai
-DOMAIN,stream-1.miraiemby.com
-
-#mirai
-DOMAIN,mi.miraiemby.com
-DOMAIN,vip1.miraiemby.com
+#mirai(主域名mi.miraiemby.com直连,播放stream-1.miraiemby.com,另有vip1.miraiemby.com子域名,后缀匹配直连)
+DOMAIN-SUFFIX,miraiemby.com
 
 #牛逼
 #ask
