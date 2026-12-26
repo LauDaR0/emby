@@ -74,9 +74,8 @@ DOMAIN,faemby.vip
 DOMAIN,wp.lyezi.cc
 DOMAIN,yp.lyezi.cc
 
-#鸡窝    
-DOMAIN,emby.sadchicktv.com
-DOMAIN,emby2.sadchicktv.com
+#鸡窝(主域名emby.sadchicktv.com直连,播放stream-1.sadchicktv.com,另有emby2.sadchicktv.com子域名,后缀匹配直连)
+DOMAIN-SUFFIX,sadchicktv.com
 
 #cc
 DOMAIN,ccemby.eu.org
@@ -284,8 +283,6 @@ DOMAIN,cf.imetyou.top
 #NON
 DOMAIN,emby.nonx.eu.cc
 
-#鸡窝
-DOMAIN,stream-1.sadchicktv.com
 
 #终点站
 DOMAIN,c.emby.wtf
