@@ -92,9 +92,6 @@ DOMAIN,bdl-in.ccwu.cc
 DOMAIN,emby1.5671234.xyz
 DOMAIN,emby2.5671234.xyz
 
-#厨子
-DOMAIN,大厨永远的神.ibukifuko.tech
-
 #mygo
 DOMAIN,mygo.agagag.eu.org
 DOMAIN,mygo2.agagag.eu.org
@@ -140,13 +137,11 @@ DOMAIN-SUFFIX,meowfly.de
 #稳健(主域名m.wenjian.de直连,另有dandan.wenjian.de子域名,后缀匹配直连)
 DOMAIN-SUFFIX,wenjian.de
 
-
 #playz
 DOMAIN,playz.panelio.org
 
 #神秘礼物
 DOMAIN,gy.smlwmv.com
-
 
 #MSKY
 DOMAIN,gcf.betop.uk
@@ -160,7 +155,6 @@ DOMAIN-SUFFIX,miraiemby.com
 #牛逼
 #ask
 DOMAIN,ask.ash.yt
-
 
 #步兵营
 DOMAIN,emby.111449.xyz
