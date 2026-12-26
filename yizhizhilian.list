@@ -16,3 +16,6 @@ DOMAIN,emby.926934.xyz
 #需要直连的
 DOMAIN,edge.microsoft.com
 DOMAIN,smtp.mail.v.cd
+
+#墨音
+DOMAIN-SUFFIX,moyin.cc
