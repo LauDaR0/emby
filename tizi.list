@@ -27,3 +27,7 @@ DOMAIN,emby.staryuki.com
 DOMAIN,emby18.5671234.xyz
 DOMAIN-SUFFIX,r2.cloudflarestorage.com
 DOMAIN,u.5671234.xyz
+
+#星云
+DOMAIN,emby.nebula-media.org
+DOMAIN,emby-cdn1.nebula-media.org
