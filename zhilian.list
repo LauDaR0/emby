@@ -14,8 +14,8 @@ DOMAIN,cf.carlos.trade
 DOMAIN,test.28.al
 DOMAIN-SUFFIX,aemby.de
 
-#惊蛰
-DOMAIN,emby.jingzhe.pro
+#惊蛰(主域名emby.jingzhe.pro直连,后缀匹配直连)
+DOMAIN-SUFFIX,jingzhe.pro
 
 #豆瓣
 DOMAIN,onatoshi.114514.quest
