@@ -88,8 +88,8 @@ DOMAIN,embya.yusen.cyou
 DOMAIN,emby.yusen.cc.cd
 DOMAIN,13.yusen.cyou
 
-#宸澄
-DOMAIN,embycc.wybcs.work
+#宸澄(主域名embycc.wybcs.work直连,播放cd2.embycc.wybcs.work子域名,后缀匹配直连)
+DOMAIN-SUFFIX,wybcs.work
 
 #茶包
 DOMAIN,tbagemby.tbag.dpdns.org
