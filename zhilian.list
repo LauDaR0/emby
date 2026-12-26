@@ -147,8 +147,8 @@ DOMAIN,playz.panelio.org
 #神秘礼物
 DOMAIN,gy.smlwmv.com
 
-#Nayovo
-DOMAIN,nay.007.us.kg
+#Nayovo(主域名nay.007.us.kg直连,播放子域名后缀匹配直连)
+DOMAIN-SUFFIX,007.us.kg
 
 #MSKY
 DOMAIN,gcf.betop.uk
