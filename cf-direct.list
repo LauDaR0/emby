@@ -1,0 +1,35 @@
+#Cloudflare直连(反代回溯优选IP测速专用,2026-12-27新建)
+#用途:Mac上cfst自动测速脚本测CF IP时绕过Loon代理,走家里电信直连,测的才是电信到CF的真实速度;不绕代理测的是代理节点出口,挑出的IP对家里没用
+#订阅方法:Loon远程规则添加本文件raw链接,策略选DIRECT(本表按仓库惯例行内不写策略,策略在订阅时指定)
+#位置:放在emby域名规则(tizi/zhilian)后面、FINAL前面;域名规则先匹配,所以挂梯域名照旧走emby指定节点,不受本表影响,也不会落FINAL兜底
+#注意:本表是CF全部IP段直连,凡是没被前面域名规则匹配、又落在CF IP上的流量都会直连;这是测速需要的,介意的话测速完可禁用本订阅
+
+#测速域名(speed.cloudflare.com,cfst下载测速走这个域名,直连)
+DOMAIN,speed.cloudflare.com
+
+#Cloudflare IPv4段(与cfst测速ip.txt一致,共25段;no-resolve表示只匹配IP不触发DNS解析,测速直连IP时直接命中)
+IP-CIDR,173.245.48.0/20,no-resolve
+IP-CIDR,103.21.244.0/22,no-resolve
+IP-CIDR,103.22.200.0/22,no-resolve
+IP-CIDR,103.31.4.0/22,no-resolve
+IP-CIDR,141.101.64.0/18,no-resolve
+IP-CIDR,108.162.192.0/18,no-resolve
+IP-CIDR,190.93.240.0/20,no-resolve
+IP-CIDR,188.114.96.0/20,no-resolve
+IP-CIDR,197.234.240.0/22,no-resolve
+IP-CIDR,198.41.128.0/17,no-resolve
+IP-CIDR,162.158.0.0/15,no-resolve
+IP-CIDR,104.16.0.0/12,no-resolve
+IP-CIDR,172.64.0.0/17,no-resolve
+IP-CIDR,172.64.128.0/18,no-resolve
+IP-CIDR,172.64.192.0/19,no-resolve
+IP-CIDR,172.64.224.0/22,no-resolve
+IP-CIDR,172.64.229.0/24,no-resolve
+IP-CIDR,172.64.230.0/23,no-resolve
+IP-CIDR,172.64.232.0/21,no-resolve
+IP-CIDR,172.64.240.0/21,no-resolve
+IP-CIDR,172.64.248.0/21,no-resolve
+IP-CIDR,172.65.0.0/16,no-resolve
+IP-CIDR,172.66.0.0/16,no-resolve
+IP-CIDR,172.67.0.0/16,no-resolve
+IP-CIDR,131.0.72.0/22,no-resolve
