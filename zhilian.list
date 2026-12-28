@@ -25,8 +25,7 @@ DOMAIN,emby.bangumi.ca
 DOMAIN,ap-cn01.emby.bangumi.ca
 DOMAIN,ap-cn02.emby.bangumi.ca
 
-#HOHAI(主域名emby-npo.hohai.eu.org直连,另有emby.hohai.eu.org子域名,后缀匹配直连)
-DOMAIN-SUFFIX,hohai.eu.org
+#HOHAI(主域名emby-npo.hohai.eu.org,播放域名emby.hohai.eu.org;2026-12-28直连播放流量在走但播不出来,换片仍播不出来,Lau指定后缀DOMAIN-SUFFIX,hohai.eu.org已移tizi挂梯试播,主+播放全挂梯,直连表不留)
 
 #月饼(主域名emby.my直连,播放proxyz-*.louyumingdeshizhu.com子域名,后缀匹配直连)
 DOMAIN,emby.my

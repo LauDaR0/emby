@@ -81,3 +81,6 @@ DOMAIN-SUFFIX,imetyou.top
 #emos(主域名video.emos.best留zhilian直连,2026-12-28主域名直连有数据;播放域名files.emosstore.sbs后缀DOMAIN-SUFFIX,emosstore.sbs已加tizi挂梯;2026-12-28复测实际播放域名为emoss.eeew.eu.org,此前落FINAL兜底,现加DOMAIN,emoss.eeew.eu.org精确域名到tizi挂梯走emby策略组,避免误伤整个eeew.eu.org)
 DOMAIN-SUFFIX,emosstore.sbs
 DOMAIN,emoss.eeew.eu.org
+
+#HOHAI(主域名emby-npo.hohai.eu.org挂梯,播放域名emby.hohai.eu.org挂梯,后缀DOMAIN-SUFFIX,hohai.eu.org主+播放全覆盖;2026-12-28直连播放大流量在走但播不出来,换片仍播不出来,Lau指定从zhilian移tizi挂梯试播走emby策略组)
+DOMAIN-SUFFIX,hohai.eu.org
