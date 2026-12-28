@@ -74,3 +74,6 @@ DOMAIN,c.emby.wtf
 
 #青柠(主域名yty675hj45.nms267.top挂梯试试,2026-12-28 Lau指定从zhilian移tizi挂梯;播放器标(梯)一致)
 DOMAIN,yty675hj45.nms267.top
+
+#PAUL(主域名cf.imetyou.top挂梯,播放域名alist1.imetyou.top挂梯,后缀DOMAIN-SUFFIX,imetyou.top主+播放全覆盖;2026-12-28播放先落FINAL兜底,改后缀直连试播能通但仅约40-50KB/s太慢,Lau指定从zhilian移tizi挂梯走emby策略组;播放器标(梯)一致)
+DOMAIN-SUFFIX,imetyou.top

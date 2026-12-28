@@ -210,8 +210,7 @@ DOMAIN,mygo3.agagag.eu.org
 #mohd
 DOMAIN,vv.montahd.com
 
-#PAUL(主域名cf.imetyou.top,播放域名alist1.imetyou.top;2026-12-28播放落FINAL兜底,Lau指定改DOMAIN-SUFFIX,imetyou.top直连试播,主+播放全直连)
-DOMAIN-SUFFIX,imetyou.top
+#PAUL(主域名cf.imetyou.top,播放域名alist1.imetyou.top;2026-12-28后缀直连试播能通但仅约40-50KB/s太慢,Lau指定DOMAIN-SUFFIX,imetyou.top已移tizi挂梯,主+播放全挂梯,直连表不留)
 
 #NON
 DOMAIN,emby.nonx.eu.cc
