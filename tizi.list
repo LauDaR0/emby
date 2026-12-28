@@ -90,3 +90,6 @@ DOMAIN-SUFFIX,imdb.com
 DOMAIN-SUFFIX,media-imdb.com
 
 #银河列车(主线路ciallo.party,副线路embyplayer.top;2026-12-28先指定都挂梯后挂梯没响应、直连也没有,Lau估计是播放器的问题,指定两个域名已移zhilian直连,梯子表不留)
+
+#CC(主域名ccemby.eu.org挂梯;2026-12-29 Lau指定从zhilian移tizi挂梯走emby策略组,不落FINAL兜底;播放器标(梯)一致)
+DOMAIN,ccemby.eu.org

@@ -116,8 +116,7 @@ DOMAIN-SUFFIX,lyezi.cc
 #鸡窝(主域名emby.sadchicktv.com直连,播放stream-1.sadchicktv.com,另有emby2.sadchicktv.com子域名,后缀匹配直连)
 DOMAIN-SUFFIX,sadchicktv.com
 
-#cc
-DOMAIN,ccemby.eu.org
+#CC(主域名ccemby.eu.org;2026-12-29 Lau指定从zhilian移tizi挂梯,直连表不留)
 
 #宸澄(主域名embycc.wybcs.work直连,播放cd2.embycc.wybcs.work子域名,后缀匹配直连)
 DOMAIN-SUFFIX,wybcs.work
