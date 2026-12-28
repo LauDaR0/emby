@@ -261,8 +261,9 @@ DOMAIN,vv.montahd.com
 
 #PAUL(主域名cf.imetyou.top,播放域名alist1.imetyou.top;2026-12-28后缀直连试播能通但仅约40-50KB/s太慢,Lau指定DOMAIN-SUFFIX,imetyou.top已移tizi挂梯,主+播放全挂梯,直连表不留)
 
-#NON
+#NON(主域名emby.nonx.eu.cc直连,播放域名openlist.nonx.eu.cc直连;2026-12-29实测播放openlist.nonx.eu.cc落FINAL兜底走全球手动策略,Lau指定加直连表试播,不落兜底;主+播放均为精确域名)
 DOMAIN,emby.nonx.eu.cc
+DOMAIN,openlist.nonx.eu.cc
 
 #终点站(主域名c.emby.wtf是要挂梯的,2026-12-28 Lau指定已移tizi挂梯,直连表不留)
 
