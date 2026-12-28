@@ -88,3 +88,7 @@ DOMAIN-SUFFIX,hohai.eu.org
 #IMDB(主域名imdb.com挂梯,视频/媒体域名imdb-video.media-imdb.com等media-imdb.com子域名挂梯,后缀DOMAIN-SUFFIX,imdb.com+DOMAIN-SUFFIX,media-imdb.com全覆盖;2026-12-28 Lau指定加tizi挂梯走emby策略组,不落FINAL兜底;直连表无IMDB域名,不冲突)
 DOMAIN-SUFFIX,imdb.com
 DOMAIN-SUFFIX,media-imdb.com
+
+#银河列车(主线路ciallo.party挂梯,副线路embyplayer.top挂梯;2026-12-28 Lau提供两个线路并指定都挂梯,主线路从zhilian移tizi、副线路新加tizi,走emby策略组不落FINAL兜底;播放器与两个反代面板Lau已自行改好)
+DOMAIN,ciallo.party
+DOMAIN,embyplayer.top
