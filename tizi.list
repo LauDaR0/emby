@@ -89,6 +89,4 @@ DOMAIN-SUFFIX,hohai.eu.org
 DOMAIN-SUFFIX,imdb.com
 DOMAIN-SUFFIX,media-imdb.com
 
-#银河列车(主线路ciallo.party挂梯,副线路embyplayer.top挂梯;2026-12-28 Lau提供两个线路并指定都挂梯,主线路从zhilian移tizi、副线路新加tizi,走emby策略组不落FINAL兜底;播放器与两个反代面板Lau已自行改好)
-DOMAIN,ciallo.party
-DOMAIN,embyplayer.top
+#银河列车(主线路ciallo.party,副线路embyplayer.top;2026-12-28先指定都挂梯后挂梯没响应、直连也没有,Lau估计是播放器的问题,指定两个域名已移zhilian直连,梯子表不留)
