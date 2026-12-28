@@ -101,8 +101,7 @@ DOMAIN-SUFFIX,yuntv.de
 #折纸(主域名xzxz.origamiart.fun直连,另有cdn.origamiart.fun子域名,后缀匹配直连)
 DOMAIN-SUFFIX,origamiart.fun
 
-#龟仙屋直连线路
-DOMAIN,zxngw-direct.gxwplay.top
+#龟仙屋(直连线路zxngw-direct.gxwplay.top及us/media/eu/sg-proxy.gxwplay.com四条线路2026-12-28已全移tizi挂梯试播,直连表不留)
 
 #光影直连线路
 DOMAIN,cdn.aurx.top
@@ -166,11 +165,6 @@ DOMAIN-SUFFIX,feiyue.lol
 #帝
 DOMAIN,emby.di0.uk
 
-#龟仙屋
-DOMAIN,us-proxy.gxwplay.com
-DOMAIN,media-proxy.gxwplay.com
-DOMAIN,eu-proxy.gxwplay.com
-DOMAIN,sg-proxy.gxwplay.com
 
 #Monta CA(ca.montahd.com直连播得动,US线路us.montahd.com直连不好已移tizi挂梯)
 DOMAIN,ca.montahd.com
