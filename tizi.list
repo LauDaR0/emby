@@ -84,3 +84,7 @@ DOMAIN,emoss.eeew.eu.org
 
 #HOHAI(主域名emby-npo.hohai.eu.org挂梯,播放域名emby.hohai.eu.org挂梯,后缀DOMAIN-SUFFIX,hohai.eu.org主+播放全覆盖;2026-12-28直连播放大流量在走但播不出来,换片仍播不出来,Lau指定从zhilian移tizi挂梯试播走emby策略组)
 DOMAIN-SUFFIX,hohai.eu.org
+
+#IMDB(主域名imdb.com挂梯,视频/媒体域名imdb-video.media-imdb.com等media-imdb.com子域名挂梯,后缀DOMAIN-SUFFIX,imdb.com+DOMAIN-SUFFIX,media-imdb.com全覆盖;2026-12-28 Lau指定加tizi挂梯走emby策略组,不落FINAL兜底;直连表无IMDB域名,不冲突)
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,media-imdb.com
