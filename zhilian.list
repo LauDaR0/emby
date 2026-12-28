@@ -172,9 +172,8 @@ DOMAIN,nsfw.oceancloud.asia
 #youno
 DOMAIN,emby.younoyes.com
 
-#银河列车(主线路ciallo.party直连,副线路embyplayer.top直连;2026-12-28 Lau提供两个线路,先指定都挂梯后挂梯没响应、直连也没有,Lau估计是播放器的问题,指定主+副两个域名从tizi移zhilian直连;yuanshen.help旧域名未动留直连;播放器与两个反代面板Lau已自行改好)
+#银河列车(主线路ciallo.party直连留zhilian,副线路embyplayer.top挂梯已移tizi;2026-12-28 Lau提供两个线路,先指定都挂梯后挂梯没响应、直连也没有,Lau估计是播放器的问题,主+副曾移zhilian直连且直连可播(Rex播不了、SenPlayer可以);2026-12-29 Lau指定副线路不要直连了放挂梯里,主线路留直连;yuanshen.help旧域名未动留直连;播放器与两个反代面板Lau已自行改好,Rex不能添加银河列车、SenPlayer有)
 DOMAIN,ciallo.party
-DOMAIN,embyplayer.top
 DOMAIN,yuanshen.help
 
 #飞喵(主域名gy.meowfly.de直连,播放子域名后缀匹配直连)
