@@ -71,3 +71,6 @@ DOMAIN,sg-proxy.gxwplay.com
 
 #终点站(主域名c.emby.wtf是要挂梯的,2026-12-28 Lau指定从zhilian移tizi挂梯;播放器标(梯)一致)
 DOMAIN,c.emby.wtf
+
+#青柠(主域名yty675hj45.nms267.top挂梯试试,2026-12-28 Lau指定从zhilian移tizi挂梯;播放器标(梯)一致)
+DOMAIN,yty675hj45.nms267.top
