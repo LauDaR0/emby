@@ -78,5 +78,6 @@ DOMAIN,yty675hj45.nms267.top
 #PAUL(主域名cf.imetyou.top挂梯,播放域名alist1.imetyou.top挂梯,后缀DOMAIN-SUFFIX,imetyou.top主+播放全覆盖;2026-12-28播放先落FINAL兜底,改后缀直连试播能通但仅约40-50KB/s太慢,Lau指定从zhilian移tizi挂梯走emby策略组;播放器标(梯)一致)
 DOMAIN-SUFFIX,imetyou.top
 
-#emos(主域名video.emos.best留zhilian直连,2026-12-28主域名直连有数据;播放域名files.emosstore.sbs不在列表覆盖内0KB未通,Lau指定播放后缀DOMAIN-SUFFIX,emosstore.sbs加tizi挂梯试播走emby策略组,覆盖播放子域名)
+#emos(主域名video.emos.best留zhilian直连,2026-12-28主域名直连有数据;播放域名files.emosstore.sbs后缀DOMAIN-SUFFIX,emosstore.sbs已加tizi挂梯;2026-12-28复测实际播放域名为emoss.eeew.eu.org,此前落FINAL兜底,现加DOMAIN,emoss.eeew.eu.org精确域名到tizi挂梯走emby策略组,避免误伤整个eeew.eu.org)
 DOMAIN-SUFFIX,emosstore.sbs
+DOMAIN,emoss.eeew.eu.org
