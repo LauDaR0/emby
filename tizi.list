@@ -89,7 +89,7 @@ DOMAIN-SUFFIX,hohai.eu.org
 DOMAIN-SUFFIX,imdb.com
 DOMAIN-SUFFIX,media-imdb.com
 
-#银河列车(副线路embyplayer.top挂梯走emby策略组,主线路ciallo.party直连留zhilian不在本表;2026-12-28 Lau提供两个线路,主+副曾移zhilian直连;2026-12-29 Lau指定副线路不要直连了放挂梯里,主线路留直连,不落FINAL兜底)
+#银河列车(副线路embyplayer.top挂梯走emby策略组,主线路ciallo.party直连留zhilian不在本表;2026-12-28 Lau提供两个线路,主+副曾移zhilian直连;2026-12-29 Lau指定副线路不要直连了放挂梯里,主线路留直连,不落FINAL兜底;线路说明:推荐代理US/HK,保底JP/SG,可直连不保障,主线路无限制、副线路屏蔽大陆/日本/澳门/台湾)
 DOMAIN,embyplayer.top
 
 #CC(主域名ccemby.eu.org挂梯,播放域名play.ccisp.eu.org挂梯,图片域名img.ccisp.eu.org等ccisp.eu.org子域名挂梯,后缀DOMAIN-SUFFIX,ccisp.eu.org播放+图片子域名全覆盖;2026-12-29 Lau指定主域名从zhilian移tizi挂梯,播放play.ccisp.eu.org与img子域名加tizi后缀挂梯走emby策略组,不落FINAL兜底;播放器标(梯)一致)
