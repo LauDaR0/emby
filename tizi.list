@@ -59,3 +59,6 @@ DOMAIN-SUFFIX,xying.de
 
 #nayovo(主域名nay.007.us.kg直连播不动改挂梯,后缀匹配挂梯)
 DOMAIN-SUFFIX,007.us.kg
+
+#乐观(主线路emby.dijia.de直连首页打不开,2026-12-28改挂梯;另两条yxrkemby.haosao.de/emby.haosao.de留zhilian直连)
+DOMAIN,emby.dijia.de

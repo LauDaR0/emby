@@ -80,8 +80,7 @@ DOMAIN-SUFFIX,dylan.xin
 #乐呵(香港直连线路)
 DOMAIN,tengotv.cc.cd
 
-#乐观
-DOMAIN,emby.dijia.de
+#乐观(主线路emby.dijia.de直连首页打不开,2026-12-28已移tizi挂梯;yxrkemby.haosao.de/emby.haosao.de两条留直连)
 DOMAIN,yxrkemby.haosao.de
 DOMAIN,emby.haosao.de
 
