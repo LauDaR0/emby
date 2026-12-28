@@ -217,8 +217,7 @@ DOMAIN,cf.imetyou.top
 #NON
 DOMAIN,emby.nonx.eu.cc
 
-#终点站
-DOMAIN,c.emby.wtf
+#终点站(主域名c.emby.wtf是要挂梯的,2026-12-28 Lau指定已移tizi挂梯,直连表不留)
 
 #乐蛙
 DOMAIN,emby.taotu.ink

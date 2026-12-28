@@ -68,3 +68,6 @@ DOMAIN,us-proxy.gxwplay.com
 DOMAIN,media-proxy.gxwplay.com
 DOMAIN,eu-proxy.gxwplay.com
 DOMAIN,sg-proxy.gxwplay.com
+
+#终点站(主域名c.emby.wtf是要挂梯的,2026-12-28 Lau指定从zhilian移tizi挂梯;播放器标(梯)一致)
+DOMAIN,c.emby.wtf
