@@ -63,8 +63,7 @@ DOMAIN-SUFFIX,007.us.kg
 #乐观(主线路emby.dijia.de直连首页打不开,2026-12-28改挂梯;另两条yxrkemby.haosao.de/emby.haosao.de留zhilian直连)
 DOMAIN,emby.dijia.de
 
-#龟仙屋(2026-12-28直连试播后改挂梯试播:直连线路zxngw-direct.gxwplay.top,另us-proxy/media-proxy/eu-proxy/sg-proxy.gxwplay.com四条线路域名,五条全挂梯)
-DOMAIN,zxngw-direct.gxwplay.top
+#龟仙屋(挂梯线路:us-proxy/media-proxy/eu-proxy/sg-proxy.gxwplay.com四条线路域名留tizi挂梯;直连线路zxngw-direct.gxwplay.top已于2026-12-28挪回zhilian直连,不在本表)
 DOMAIN,us-proxy.gxwplay.com
 DOMAIN,media-proxy.gxwplay.com
 DOMAIN,eu-proxy.gxwplay.com
