@@ -1,22 +1,28 @@
-#emby分流规则总
-# ===== 直连节点 =====
-#emby直连
-#西瓜
-DOMAIN,us.chilledmelon.com
-DOMAIN,us.697758.xyz
+#emby分流规则总(tizizong=直连+梯子综合表)
+#2026-12-29 Lau指定同步:本表=zhilian.list直连144条+tizi.list梯子43条,合计187条,两表无重叠
+#用途:总表/备用表,平时在Loon里禁用;实际分流以zhilian(直连)+tizi(挂梯走emby策略组)两张启用表为准
+#注意:本表若在Loon里启用并指定单一策略,下面直连段和梯子段会统一走该策略,段名只表示域名在分表中的归属
+#同步说明:旧总表139条中40条旧精确域名已被分表的DOMAIN-SUFFIX覆盖或已删除(如cm.772111.xyz线路已删),本次按分表现状去掉;分表新增的后缀/播放域名/emos反代域名等88条已补入
+#各服务器主域名/播放域名/直连或挂梯的详细备注保留在下面对应段落,与分表一致
 
-#叔服
-DOMAIN,emby.shufu.club
+# ===== 直连段(同步自zhilian.list,144条) =====
+#桃子
+DOMAIN,embymv.cc
+
+#冰镇西瓜(主域名us.chilledmelon.com直连,另有us.697758.xyz域名,后缀匹配直连)
+DOMAIN-SUFFIX,chilledmelon.com
+DOMAIN,us.697758.xyz
 
 #特卡
 DOMAIN,emby.carlos.trade
 DOMAIN,cf.carlos.trade
 
-#起点站
+#起点站(主域名test.28.al直连,另有aemby.de域名,后缀匹配直连)
 DOMAIN,test.28.al
+DOMAIN-SUFFIX,aemby.de
 
-#惊蛰
-DOMAIN,emby.jingzhe.pro
+#惊蛰(主域名emby.jingzhe.pro直连,后缀匹配直连)
+DOMAIN-SUFFIX,jingzhe.pro
 
 #豆瓣
 DOMAIN,onatoshi.114514.quest
@@ -26,16 +32,12 @@ DOMAIN,emby.bangumi.ca
 DOMAIN,ap-cn01.emby.bangumi.ca
 DOMAIN,ap-cn02.emby.bangumi.ca
 
-#HOHAI
-DOMAIN,emby.hohai.eu.org
+#HOHAI(主域名emby-npo.hohai.eu.org,播放域名emby.hohai.eu.org;2026-12-28直连播放流量在走但播不出来,换片仍播不出来,Lau指定后缀DOMAIN-SUFFIX,hohai.eu.org已移tizi挂梯试播,主+播放全挂梯,直连表不留)
 
-#HOHAI
-DOMAIN,emby-npo.hohai.eu.org
-
-#月饼
+#月饼(主域名emby.my直连,播放proxyz-*.louyumingdeshizhu.com子域名,后缀匹配直连)
 DOMAIN,emby.my
 DOMAIN,speedtest-babybus.apple-cdn.net
-DOMAIN,proxyz-c12d559e06d0bf7f.louyumingdeshizhu.com
+DOMAIN-SUFFIX,louyumingdeshizhu.com
 
 #佬友记
 DOMAIN,lyj.ysz.dpdns.org
@@ -47,55 +49,94 @@ DOMAIN,saodu6.cn
 DOMAIN,5165163.xyz
 DOMAIN,ty302.saodu.wang
 
-#OKemby
-DOMAIN,link00.okemby.org
-DOMAIN,link01.okemby.org
+#OK(主域名link00.okemby.org直连,另有link01.okemby.org子域名,后缀匹配直连)
+DOMAIN-SUFFIX,okemby.org
 
-#404
-DOMAIN,doki.olivoo.org
-DOMAIN,lite.olivoo.org
+#404(主域名doki.olivoo.org直连,另有lite.olivoo.org子域名,后缀匹配直连)
+DOMAIN-SUFFIX,olivoo.org
 
-#ETFLIX
+#ETFLIX/ETF(主域名goemby.entertang.work直连,另有goemby.etflix.lol/embygogo.entertang.work直连;播放地址是单独的cloudcube.wuxi.cn,2026-12-29实测播放大流量分段80-149MB走GEOIP,cn直连通畅,Lau指定把播放域名DOMAIN,cloudcube.wuxi.cn精确加直连表,不靠GEOIP兜底、不落FINAL;cloudcube.wuxi.cn是通用国内CDN域名,只加精确域名不加wuxi.cn后缀,避免误伤其他站点)
 DOMAIN,goemby.entertang.work
 DOMAIN,goemby.etflix.lol
 DOMAIN,embygogo.entertang.work
+DOMAIN,cloudcube.wuxi.cn
 
 #EMOS
 DOMAIN,video.emos.best
 DOMAIN,music.emos.best
 DOMAIN,abs.emos.best
+#emos反代备用线路(2026-12-28从Rex云端同步备用线路全部提取,共47个域名;Lau纠正反代线路都是直连的,全部放直连表emos备注下,不挂梯;主域名video.emos.best已在上方,不重复加)
+DOMAIN,emby.lukar.dpdns.org
+DOMAIN,emos.zxcn.de
+DOMAIN,emby.66666320.xyz
+DOMAIN,emos.jefft.me
+DOMAIN,emby.yangzi775.xyz
+DOMAIN,clun.top
+DOMAIN,emos.fandai.de5.net
+DOMAIN,emos.clun.top
+DOMAIN,emos.777666888.xyz
+DOMAIN,api.1e.lol
+DOMAIN,emos.211985.kdns.fr
+DOMAIN,emos.wangjunqiang.indevs.in
+DOMAIN,newemos.mt6688999.dpdns.org
+DOMAIN,emos.saga8.dpdns.org
+DOMAIN,emos.goldenarch.qzz.io
+DOMAIN,emos.cnmbyd.xyz
+DOMAIN,emos.137127.xyz
+DOMAIN,emos.dirige.de5.net
+DOMAIN,dx.dirige.de5.net
+DOMAIN,yd.dirige.de5.net
+DOMAIN,lt.dirige.de5.net
+DOMAIN,emos.660990.xyz
+DOMAIN,emos.tpuqc.dpdns.org
+DOMAIN,emos.mt6688999.dpdns.org
+DOMAIN,pro.111196123.xyz
+DOMAIN,emos.030666.xyz
+DOMAIN,media.emos.club
+DOMAIN,emos.767873.xyz
+DOMAIN,emby.fuk.indevs.in
+DOMAIN,a.aiaa.top
+DOMAIN,emby.smartstart.eu.org
+DOMAIN,emos.200038.xyz
+DOMAIN,hk.f2f.pp.ua
+DOMAIN,emby.lukar.ccwu.cc
+DOMAIN,emby.cf99.dpdns.org
+DOMAIN,emos.cyclince.de
+DOMAIN,fake.xx.kg
+DOMAIN,emos.lyra.us.ci
+DOMAIN,fd.jzdj.dpdns.org
+DOMAIN,emos.e.265209.xyz
+DOMAIN,emos.liuer.linkpc.net
+DOMAIN,fd.568686.xyz
+DOMAIN,emos.xunye8.dpdns.org
+DOMAIN,yuzai.688688.eu.cc
+DOMAIN,emby-proxy-panel.jetchao2.kdns.fr
+DOMAIN,emby.akingovo.dpdns.org
+DOMAIN,emos.xerodragon.dpdns.org
 
 #无拘
 DOMAIN,faemby.vip
 
-#叶子
-DOMAIN,wp.lyezi.cc
-DOMAIN,yp.lyezi.cc
+#叶子(主域名wp.lyezi.cc直连,另有yp.lyezi.cc子域名,后缀匹配直连)
+DOMAIN-SUFFIX,lyezi.cc
 
-#鸡窝
-DOMAIN,emby.sadchicktv.com
-DOMAIN,emby2.sadchicktv.com
+#鸡窝(主域名emby.sadchicktv.com直连,播放stream-1.sadchicktv.com,另有emby2.sadchicktv.com子域名,后缀匹配直连)
+DOMAIN-SUFFIX,sadchicktv.com
 
-#cc
-DOMAIN,ccemby.eu.org
+#CC(主域名ccemby.eu.org;2026-12-29 Lau指定从zhilian移tizi挂梯,直连表不留)
 
-#牛逼
-DOMAIN,cm.772111.xyz
+#宸澄(主域名embycc.wybcs.work直连,播放cd2.embycc.wybcs.work子域名,后缀匹配直连)
+DOMAIN-SUFFIX,wybcs.work
 
-#宸澄
-DOMAIN,embycc.wybcs.work
+#宸宇(主域名hk2.dylan.xin直连,播放media.dylan.xin,另有hk.dylan.xin子域名,后缀匹配直连)
+DOMAIN-SUFFIX,dylan.xin
 
-#宸宇
-DOMAIN,hk2.dylan.xin
-DOMAIN,media.dylan.xin
+#乐呵(香港直连线路)
+DOMAIN,tengotv.cc.cd
 
-#乐观
-DOMAIN,emby.dijia.de
+#乐观(主线路emby.dijia.de直连首页打不开,2026-12-28已移tizi挂梯;yxrkemby.haosao.de/emby.haosao.de两条留直连)
 DOMAIN,yxrkemby.haosao.de
 DOMAIN,emby.haosao.de
-
-#青柠
-DOMAIN,yty675hj45.nms267.top
 
 #BDL
 DOMAIN,bdl-in.ccwu.cc
@@ -103,32 +144,31 @@ DOMAIN,bdl-in.ccwu.cc
 #略略略
 DOMAIN,emby1.5671234.xyz
 DOMAIN,emby2.5671234.xyz
-DOMAIN,emby18.5671234.xyz
 
 #mygo
 DOMAIN,mygo.agagag.eu.org
 DOMAIN,mygo2.agagag.eu.org
-DOMAIN,mygo3.agagag.eu.org
 
-#折纸
-DOMAIN,xzxz.origamiart.fun
-DOMAIN,cdn.origamiart.fun
+#常温西瓜(主域名www.yuntv.de直连,另有xg.yuntv.de子域名,后缀匹配直连)
+DOMAIN-SUFFIX,yuntv.de
 
-#龟仙屋直连线路
+#折纸(主域名xzxz.origamiart.fun直连,另有cdn.origamiart.fun子域名,后缀匹配直连)
+DOMAIN-SUFFIX,origamiart.fun
+
+#龟仙屋(直连线路zxngw-direct.gxwplay.top放直连,2026-12-28 Lau指定挪回zhilian;另us-proxy/media-proxy/eu-proxy/sg-proxy.gxwplay.com四条线路域名留tizi挂梯)
 DOMAIN,zxngw-direct.gxwplay.top
 
-# ===== 代理节点 =====
-#探花
-DOMAIN,tanhuatv.site
+#光影直连线路
+DOMAIN,cdn.aurx.top
 
-#游骑兵
-DOMAIN,emby.heisi.org
+#叔服
+DOMAIN,emby.shufu.club
+
+#探花
+DOMAIN-SUFFIX,tanhuatv.site
 
 #非越
 DOMAIN,cf.sfcj.org
-
-#桃子
-DOMAIN,embymv.cc
 
 #云海互联
 DOMAIN,emby.oceancloud.asia
@@ -139,70 +179,34 @@ DOMAIN,nsfw.oceancloud.asia
 #youno
 DOMAIN,emby.younoyes.com
 
-#银河列车
+#银河列车(主线路ciallo.party直连留zhilian,副线路embyplayer.top挂梯已移tizi;2026-12-28 Lau提供两个线路,先指定都挂梯后挂梯没响应、直连也没有,Lau估计是播放器的问题,主+副曾移zhilian直连且直连可播(Rex播不了、SenPlayer可以);2026-12-29 Lau指定副线路不要直连了放挂梯里,主线路留直连;yuanshen.help旧域名未动留直连;播放器与两个反代面板Lau已自行改好,Rex不能添加银河列车、SenPlayer有;线路说明:推荐代理US/HK,保底JP/SG,可直连不保障,主线路无限制、副线路屏蔽大陆/日本/澳门/台湾)
 DOMAIN,ciallo.party
 DOMAIN,yuanshen.help
 
-#SaturDay.Lite
-DOMAIN,lite.saturdayent.top
+#飞喵(主域名gy.meowfly.de直连,播放子域名后缀匹配直连)
+DOMAIN-SUFFIX,meowfly.de
 
-#飞了个喵
-DOMAIN,gy.meowfly.de
-
-#稳健
-DOMAIN,m.wenjian.de
-
-#星云
-DOMAIN,emby.nebula-media.org
-DOMAIN,emby-cdn1.nebula-media.org
-
-#临境(新主域名one.liminalnet.com挂梯,旧域名emby.liminalnet.com已删)
-DOMAIN,one.liminalnet.com
+#稳健(主域名m.wenjian.de直连,另有dandan.wenjian.de子域名,后缀匹配直连)
+DOMAIN-SUFFIX,wenjian.de
 
 #playz
 DOMAIN,playz.panelio.org
 
-#守候
-DOMAIN,lite.cn2gias.uk
-
 #神秘礼物
 DOMAIN,gy.smlwmv.com
-
-#nayovo(主域名nay.007.us.kg直连播不动改挂梯,后缀匹配挂梯)
-DOMAIN-SUFFIX,007.us.kg
 
 #MSKY
 DOMAIN,gcf.betop.uk
 
-#乐队(主域名genshin.biliblili.uk挂梯,大陆优化l5okyats-2lruf01f.biliblili.uk后缀匹配挂梯;电信bilibili.43992026.xyz/移动优化V6 bilibiliv6.43992026.xyz后缀匹配挂梯,四条线路全挂梯)
-DOMAIN,genshin.biliblili.uk
-DOMAIN-SUFFIX,biliblili.uk
-DOMAIN-SUFFIX,43992026.xyz
+#周三晚(主域名thxnk.cc直连,播放域名api.thxnk.cc直连;2026-12-29 SenPlayer实测播放api.thxnk.cc落FINAL兜底,原精确DOMAIN,thxnk.cc覆盖不到api子域名,Lau指定改DOMAIN-SUFFIX,thxnk.cc直连,主+播放全直连,不落兜底)
+DOMAIN-SUFFIX,thxnk.cc
 
-#周三晚
-DOMAIN,thxnk.cc
-
-#mirai
-DOMAIN,stream-1.miraiemby.com
-
-#mirai
-DOMAIN,mi.miraiemby.com
-DOMAIN,vip1.miraiemby.com
+#mirai(主域名mi.miraiemby.com直连,播放stream-1.miraiemby.com,另有vip1.miraiemby.com子域名,后缀匹配直连)
+DOMAIN-SUFFIX,miraiemby.com
 
 #牛逼
-DOMAIN,772111.xyz
-DOMAIN,us.772111.xyz
-DOMAIN,ltx.niubi.us.kg
-
 #ask
 DOMAIN,ask.ash.yt
-
-#星影(主域名xying1314.xyz直连打不开改挂梯,另有xying.de域名,后缀匹配挂梯)
-DOMAIN-SUFFIX,xying1314.xyz
-DOMAIN-SUFFIX,xying.de
-
-#织象
-DOMAIN,watch.vegatela.com
 
 #步兵营
 DOMAIN,emby.111449.xyz
@@ -210,38 +214,21 @@ DOMAIN,emby.111449.xyz
 #猫窝
 DOMAIN,mwgy.stieff.uk
 
-#飞越彩虹
-DOMAIN,fych.feiyue.lol
-
-#edge
-DOMAIN,emby.staryuki.com
-
-#乐呵
-DOMAIN,tengotv.cc.cd
+#飞越彩虹(主域名fych.feiyue.lol直连,后缀匹配直连)
+DOMAIN-SUFFIX,feiyue.lol
 
 #帝
 DOMAIN,emby.di0.uk
 
-#龟仙屋
-DOMAIN,us-proxy.gxwplay.com
-DOMAIN,eu-proxy.gxwplay.com
-DOMAIN,media-proxy.gxwplay.com
-DOMAIN,sg-proxy.gxwplay.com
 
-#Monta HD
+#Monta CA(ca.montahd.com直连播得动,US线路us.montahd.com直连不好已移tizi挂梯)
 DOMAIN,ca.montahd.com
-DOMAIN,us.montahd.com
-
-#常温西瓜
-DOMAIN,www.yuntv.de
-DOMAIN,xg.yuntv.de
 
 #合欢宗
 DOMAIN,ebjh.siyouyun.eu.org
 
 #光影
 DOMAIN,emby.aurx.top
-DOMAIN,cdn.aurx.top
 
 #风月阁
 DOMAIN,emby.hellohk.me
@@ -258,41 +245,31 @@ DOMAIN,bocchi.bilibili-danmu.uk
 DOMAIN,dm.liuuu.top
 DOMAIN,dmk.liuuu.top
 
-#这只猫
+#这只猫(主域名vipdc.covh.eu.org直连,播放deage1.ftp2.eu.org子域名,后缀匹配直连)
 DOMAIN,eb.zzm.li
 DOMAIN,vipdc.covh.eu.org
+DOMAIN-SUFFIX,ftp2.eu.org
 
-#海豚
-DOMAIN,emby.barrybarry.top
+#海豚(主域名emby.barrybarry.top直连,后缀匹配直连)
+DOMAIN-SUFFIX,barrybarry.top
 
-#怎么回事
-DOMAIN,emby-cf.suil.dpdns.org
-DOMAIN,emby-media.suil.dpdns.org
+#potdot(主域名eco.potdot.de;2026-12-29 Lau指定已移tizi挂梯,直连表不留)
+
+#青柠(主域名yty675hj45.nms267.top是要挂梯试试的,2026-12-28 Lau指定已移tizi挂梯,直连表不留)
+
+#mygo
+DOMAIN,mygo3.agagag.eu.org
 
 #mohd
 DOMAIN,vv.montahd.com
 
-#paul
-DOMAIN,cf.imetyou.top
+#PAUL(主域名cf.imetyou.top,播放域名alist1.imetyou.top;2026-12-28后缀直连试播能通但仅约40-50KB/s太慢,Lau指定DOMAIN-SUFFIX,imetyou.top已移tizi挂梯,主+播放全挂梯,直连表不留)
 
-#NON
+#NON(主域名emby.nonx.eu.cc直连,播放域名openlist.nonx.eu.cc直连;2026-12-29实测播放openlist.nonx.eu.cc落FINAL兜底走全球手动策略,Lau指定加直连表试播,不落兜底;主+播放均为精确域名)
 DOMAIN,emby.nonx.eu.cc
+DOMAIN,openlist.nonx.eu.cc
 
-#营养快线
-DOMAIN,yykx.top
-
-#potdot
-DOMAIN,eco.potdot.de
-
-#rex模块
-DOMAIN,chigua.com
-DOMAIN,workers.dev
-
-#鸡窝
-DOMAIN,stream-1.sadchicktv.com
-
-#终点站
-DOMAIN,c.emby.wtf
+#终点站(主域名c.emby.wtf是要挂梯的,2026-12-28 Lau指定已移tizi挂梯,直连表不留)
 
 #乐蛙
 DOMAIN,emby.taotu.ink
@@ -303,16 +280,120 @@ DOMAIN,xiangshechulai.zhyu.de
 #Youno Air(主域名site.younoair.de直连,后缀匹配直连;播放走r2.cloudflarestorage.com后缀挂梯,见tizi)
 DOMAIN-SUFFIX,younoair.de
 
-#臻影
-DOMAIN,fd1.kingemby.xyz
+#臻影(主域名fd1.kingemby.xyz直连,后缀匹配直连)
+DOMAIN-SUFFIX,kingemby.xyz
 
 #予初
 DOMAIN,yuchu.tv
 
-#茶百道
-DOMAIN,caedeg.chapanda.site
-DOMAIN,usedeg.chapanda.site
-DOMAIN,deedeg.chapanda.site
+#Monta
+#茶百道(主域名caedeg.chapanda.site直连,另有usedeg/deedeg.chapanda.site子域名,后缀匹配直连)
+DOMAIN-SUFFIX,chapanda.site
 
 #挂壁
 DOMAIN,emby.guabitv.online
+
+#营养快线(主域名yykx.top直连,播放子域名后缀匹配直连)
+DOMAIN-SUFFIX,yykx.top
+
+#游骑兵CF
+DOMAIN,emby666.alien666.de5.net
+DOMAIN,emby777.alien666.de5.net
+
+# ===== 梯子段(同步自tizi.list,43条,挂梯走emby策略组) =====
+#rex模块
+DOMAIN-SUFFIX,chigua.com
+DOMAIN-SUFFIX,workers.dev
+
+#牛逼
+DOMAIN,772111.xyz
+DOMAIN,us.772111.xyz
+
+#游骑兵
+DOMAIN,emby.heisi.org
+
+#牛逼LTX
+DOMAIN,ltx.niubi.us.kg
+
+#怎么肥事
+DOMAIN,emby-cf.suil.dpdns.org
+DOMAIN,emby-media.suil.dpdns.org
+
+#edge
+DOMAIN,emby.staryuki.com
+
+#略略略/Youno Air播放(略略略18主域名emby18.5671234.xyz挂梯;播放r2.cloudflarestorage.com后缀挂梯,Youno Air播放亦走此R2后缀挂梯,主域名site.younoair.de直连见zhilian)
+DOMAIN,emby18.5671234.xyz
+DOMAIN-SUFFIX,r2.cloudflarestorage.com
+DOMAIN,u.5671234.xyz
+
+#星云(主域名emby.nebula-media.org挂梯,播放流play1.nebula-media.org挂梯,cdn1备用)
+DOMAIN,emby.nebula-media.org
+DOMAIN,emby-cdn1.nebula-media.org
+DOMAIN,play1.nebula-media.org
+
+#织象(主域名watch.vegatela.com,播放edge.vegatela.com子域名,直连播不动改挂梯,后缀匹配)
+DOMAIN-SUFFIX,vegatela.com
+
+#狗服(直连播不动改挂梯)
+DOMAIN,lite.saturdayent.top
+
+#Monta US(us.montahd.com直连不好改挂梯,CA线路ca.montahd.com留zhilian直连)
+DOMAIN,us.montahd.com
+
+#守候(主域名lite.cn2gias.uk直连进不去改挂梯)
+DOMAIN,lite.cn2gias.uk
+
+#乐队(主域名genshin.biliblili.uk挂梯,大陆优化l5okyats-2lruf01f.biliblili.uk后缀匹配挂梯;电信bilibili.43992026.xyz/移动优化V6 bilibiliv6.43992026.xyz后缀匹配挂梯,四条线路全挂梯)
+DOMAIN,genshin.biliblili.uk
+DOMAIN-SUFFIX,biliblili.uk
+DOMAIN-SUFFIX,43992026.xyz
+
+#临境(新主域名one.liminalnet.com挂梯)
+DOMAIN,one.liminalnet.com
+
+#星影(主域名xying1314.xyz直连打不开改挂梯,另有xying.de域名,后缀匹配挂梯)
+DOMAIN-SUFFIX,xying1314.xyz
+DOMAIN-SUFFIX,xying.de
+
+#nayovo(主域名nay.007.us.kg直连播不动改挂梯,后缀匹配挂梯)
+DOMAIN-SUFFIX,007.us.kg
+
+#乐观(主线路emby.dijia.de直连首页打不开,2026-12-28改挂梯;另两条yxrkemby.haosao.de/emby.haosao.de留zhilian直连)
+DOMAIN,emby.dijia.de
+
+#龟仙屋(挂梯线路:us-proxy/media-proxy/eu-proxy/sg-proxy.gxwplay.com四条线路域名留tizi挂梯;直连线路zxngw-direct.gxwplay.top已于2026-12-28挪回zhilian直连,不在本表)
+DOMAIN,us-proxy.gxwplay.com
+DOMAIN,media-proxy.gxwplay.com
+DOMAIN,eu-proxy.gxwplay.com
+DOMAIN,sg-proxy.gxwplay.com
+
+#终点站(主域名c.emby.wtf是要挂梯的,2026-12-28 Lau指定从zhilian移tizi挂梯;播放器标(梯)一致)
+DOMAIN,c.emby.wtf
+
+#青柠(主域名yty675hj45.nms267.top挂梯试试,2026-12-28 Lau指定从zhilian移tizi挂梯;播放器标(梯)一致)
+DOMAIN,yty675hj45.nms267.top
+
+#PAUL(主域名cf.imetyou.top挂梯,播放域名alist1.imetyou.top挂梯,后缀DOMAIN-SUFFIX,imetyou.top主+播放全覆盖;2026-12-28播放先落FINAL兜底,改后缀直连试播能通但仅约40-50KB/s太慢,Lau指定从zhilian移tizi挂梯走emby策略组;播放器标(梯)一致)
+DOMAIN-SUFFIX,imetyou.top
+
+#emos(主域名video.emos.best留zhilian直连,2026-12-28主域名直连有数据;播放域名files.emosstore.sbs后缀DOMAIN-SUFFIX,emosstore.sbs已加tizi挂梯;2026-12-28复测实际播放域名为emoss.eeew.eu.org,此前落FINAL兜底,现加DOMAIN,emoss.eeew.eu.org精确域名到tizi挂梯走emby策略组,避免误伤整个eeew.eu.org)
+DOMAIN-SUFFIX,emosstore.sbs
+DOMAIN,emoss.eeew.eu.org
+
+#HOHAI(主域名emby-npo.hohai.eu.org挂梯,播放域名emby.hohai.eu.org挂梯,后缀DOMAIN-SUFFIX,hohai.eu.org主+播放全覆盖;2026-12-28直连播放大流量在走但播不出来,换片仍播不出来,Lau指定从zhilian移tizi挂梯试播走emby策略组)
+DOMAIN-SUFFIX,hohai.eu.org
+
+#IMDB(主域名imdb.com挂梯,视频/媒体域名imdb-video.media-imdb.com等media-imdb.com子域名挂梯,后缀DOMAIN-SUFFIX,imdb.com+DOMAIN-SUFFIX,media-imdb.com全覆盖;2026-12-28 Lau指定加tizi挂梯走emby策略组,不落FINAL兜底;直连表无IMDB域名,不冲突)
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,media-imdb.com
+
+#银河列车(副线路embyplayer.top挂梯走emby策略组,主线路ciallo.party直连留zhilian不在本表;2026-12-28 Lau提供两个线路,主+副曾移zhilian直连;2026-12-29 Lau指定副线路不要直连了放挂梯里,主线路留直连,不落FINAL兜底;线路说明:推荐代理US/HK,保底JP/SG,可直连不保障,主线路无限制、副线路屏蔽大陆/日本/澳门/台湾)
+DOMAIN,embyplayer.top
+
+#CC(主域名ccemby.eu.org挂梯,播放域名play.ccisp.eu.org挂梯,图片域名img.ccisp.eu.org等ccisp.eu.org子域名挂梯,后缀DOMAIN-SUFFIX,ccisp.eu.org播放+图片子域名全覆盖;2026-12-29 Lau指定主域名从zhilian移tizi挂梯,播放play.ccisp.eu.org与img子域名加tizi后缀挂梯走emby策略组,不落FINAL兜底;播放器标(梯)一致)
+DOMAIN,ccemby.eu.org
+DOMAIN-SUFFIX,ccisp.eu.org
+
+#potdot(主域名eco.potdot.de挂梯;2026-12-29 Lau指定从zhilian移tizi挂梯走emby策略组,不落FINAL兜底)
+DOMAIN,eco.potdot.de
