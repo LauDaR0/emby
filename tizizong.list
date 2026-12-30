@@ -1,11 +1,11 @@
 #emby分流规则总(tizizong=直连+梯子综合表)
-#2026-12-29 Lau指定同步:本表=zhilian.list直连144条+tizi.list梯子43条,合计187条,两表无重叠
+#2026-12-29 Lau指定同步:本表=zhilian.list直连144条+tizi.list梯子43条,合计187条,两表无重叠;2026-12-30 Lau指定新增Orrin直连1条,现直连145条+梯子43条,合计188条
 #用途:总表/备用表,平时在Loon里禁用;实际分流以zhilian(直连)+tizi(挂梯走emby策略组)两张启用表为准
 #注意:本表若在Loon里启用并指定单一策略,下面直连段和梯子段会统一走该策略,段名只表示域名在分表中的归属
 #同步说明:旧总表139条中40条旧精确域名已被分表的DOMAIN-SUFFIX覆盖或已删除(如cm.772111.xyz线路已删),本次按分表现状去掉;分表新增的后缀/播放域名/emos反代域名等88条已补入
 #各服务器主域名/播放域名/直连或挂梯的详细备注保留在下面对应段落,与分表一致
 
-# ===== 直连段(同步自zhilian.list,144条) =====
+# ===== 直连段(同步自zhilian.list,145条) =====
 #桃子
 DOMAIN,embymv.cc
 
@@ -299,6 +299,9 @@ DOMAIN-SUFFIX,yykx.top
 #游骑兵CF
 DOMAIN,emby666.alien666.de5.net
 DOMAIN,emby777.alien666.de5.net
+
+#Orrin(域名orrin.20031104.xyz直连;2026-12-30 Lau指定添加直连表和tizizong总表直连段,精确DOMAIN匹配;播放域名/实测待确认)
+DOMAIN,orrin.20031104.xyz
 
 # ===== 梯子段(同步自tizi.list,43条,挂梯走emby策略组) =====
 #rex模块
