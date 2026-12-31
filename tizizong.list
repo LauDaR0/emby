@@ -401,5 +401,5 @@ DOMAIN-SUFFIX,ccisp.eu.org
 #potdot(主域名eco.potdot.de挂梯;2026-12-29 Lau指定从zhilian移tizi挂梯走emby策略组,不落FINAL兜底)
 DOMAIN,eco.potdot.de
 
-#驭龍(主域名dragon.wybcs.work挂梯,精确DOMAIN匹配走emby策略组;播放流量同主域名,无单独播放域名;2026-12-31 Lau指定添加梯子表和tizizong总表梯子段,iPhone实测命中DOMAIN,dragon.wybcs.work,emby走香港节点,active播放连接下载约581.79MB且在涨,另有completed约28.32MB,未落FINAL;宸澄直连后缀已收窄为embycc.wybcs.work且同窗口命中DIRECT,收窄生效未抢驭龍,挂梯不依赖Loon表顺序)
+#驭龍(服务器禁止直连,必须挂梯,不要挪直连表;主域名dragon.wybcs.work挂梯,精确DOMAIN匹配走emby策略组;播放流量同主域名,无单独播放域名;2026-12-31 Lau指定添加梯子表和tizizong总表梯子段,iPhone实测命中DOMAIN,dragon.wybcs.work,emby走香港节点,active播放连接下载约581.79MB且在涨,另有completed约28.32MB,未落FINAL;宸澄直连后缀已收窄为embycc.wybcs.work且同窗口命中DIRECT,收窄生效未抢驭龍,挂梯不依赖Loon表顺序)
 DOMAIN,dragon.wybcs.work
