@@ -118,8 +118,8 @@ DOMAIN-SUFFIX,sadchicktv.com
 
 #CC(主域名ccemby.eu.org;2026-12-29 Lau指定从zhilian移tizi挂梯,直连表不留)
 
-#宸澄(主域名embycc.wybcs.work直连,播放cd2.embycc.wybcs.work子域名,后缀匹配直连)
-DOMAIN-SUFFIX,wybcs.work
+#宸澄(主域名embycc.wybcs.work直连,播放cd2.embycc.wybcs.work子域名,embycc.wybcs.work后缀匹配直连;2026-12-31因驭龍dragon.wybcs.work需挂梯,原wybcs.work裸后缀覆盖它,故收窄为embycc.wybcs.work后缀,覆盖主域名与cd2播放子域名直连,不再覆盖dragon/music)
+DOMAIN-SUFFIX,embycc.wybcs.work
 
 #宸宇(主域名hk2.dylan.xin直连,播放media.dylan.xin,另有hk.dylan.xin子域名,后缀匹配直连)
 DOMAIN-SUFFIX,dylan.xin
