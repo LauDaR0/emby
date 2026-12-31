@@ -98,3 +98,6 @@ DOMAIN-SUFFIX,ccisp.eu.org
 
 #potdot(主域名eco.potdot.de挂梯;2026-12-29 Lau指定从zhilian移tizi挂梯走emby策略组,不落FINAL兜底)
 DOMAIN,eco.potdot.de
+
+#驭龍(域名dragon.wybcs.work挂梯;2026-12-31 Lau指定添加梯子表和tizizong总表梯子段,精确DOMAIN匹配;注意zhilian有宸澄DOMAIN-SUFFIX,wybcs.work直连后缀覆盖本域名,靠Loon里emby挂梯分排在emby直连分之前使本精确规则优先命中挂梯;播放域名/实测待确认)
+DOMAIN,dragon.wybcs.work
