@@ -104,3 +104,5 @@ DOMAIN,dragon.wybcs.work
 
 #电视台(主域名emby.ichinosekotomi.com挂梯;2026-12-31 Lau指定添加梯子表和tizizong总表梯子段,精确DOMAIN匹配;播放域名/实测待确认)
 DOMAIN,emby.ichinosekotomi.com
+#风月阁(主域名emby.599780.xyz挂梯;2027-01-01先放直连试测打不开,命中直连规则只有小流量,故挪梯子表和tizizong总表梯子段,精确DOMAIN匹配;播放域名/实测待确认)
+DOMAIN,emby.599780.xyz

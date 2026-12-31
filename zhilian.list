@@ -295,6 +295,3 @@ DOMAIN,emby777.alien666.de5.net
 
 #Orrin(主域名orrin.20031104.xyz直连,精确DOMAIN匹配;播放走国内CDN cmecloud.cn轮换域名,靠GEOIP,cn直连不加表;2026-12-30 Lau指定添加直连表和tizizong总表直连段,iPhone实测:刷新规则前曾落FINAL全球手动策略,刷新后命中DOMAIN,orrin.20031104.xyz,DIRECT走DIRECT主域名下载约6.92MB,播放大流量在ykj-eos-dg5-01.eos-dongguan-6.cmecloud.cn命中GEOIP,cn,DIRECT约1.30GB)
 DOMAIN,orrin.20031104.xyz
-
-#风月阁(主域名emby.599780.xyz直连试测;2027-01-01 Lau指定先放直连表试,精确DOMAIN匹配;此前未入任何分流表落FINAL全球手动策略;播放域名/实测待确认)
-DOMAIN,emby.599780.xyz
