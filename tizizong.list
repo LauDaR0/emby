@@ -1,5 +1,5 @@
 #emby分流规则总(tizizong=直连+梯子综合表)
-#2026-12-29 Lau指定同步:本表=zhilian.list直连144条+tizi.list梯子43条,合计187条,两表无重叠;2026-12-30 Lau指定新增Orrin直连1条,现直连145条+梯子43条,合计188条;2026-12-31 Lau指定新增驭龍挂梯1条,现直连145条+梯子44条,合计189条
+#2026-12-29 Lau指定同步:本表=zhilian.list直连144条+tizi.list梯子43条,合计187条,两表无重叠;2026-12-30 Lau指定新增Orrin直连1条,现直连145条+梯子43条,合计188条;2026-12-31 Lau指定新增驭龍挂梯1条,现直连145条+梯子44条,合计189条;2026-12-31 Lau指定新增emby.ichinosekotomi.com挂梯1条,现直连145条+梯子45条,合计190条
 #用途:总表/备用表,平时在Loon里禁用;实际分流以zhilian(直连)+tizi(挂梯走emby策略组)两张启用表为准
 #注意:本表若在Loon里启用并指定单一策略,下面直连段和梯子段会统一走该策略,段名只表示域名在分表中的归属
 #同步说明:旧总表139条中40条旧精确域名已被分表的DOMAIN-SUFFIX覆盖或已删除(如cm.772111.xyz线路已删),本次按分表现状去掉;分表新增的后缀/播放域名/emos反代域名等88条已补入
@@ -303,7 +303,7 @@ DOMAIN,emby777.alien666.de5.net
 #Orrin(主域名orrin.20031104.xyz直连,精确DOMAIN匹配;播放走国内CDN cmecloud.cn轮换域名,靠GEOIP,cn直连不加表;2026-12-30 Lau指定添加直连表和tizizong总表直连段,iPhone实测:刷新规则前曾落FINAL全球手动策略,刷新后命中DOMAIN,orrin.20031104.xyz,DIRECT走DIRECT主域名下载约6.92MB,播放大流量在ykj-eos-dg5-01.eos-dongguan-6.cmecloud.cn命中GEOIP,cn,DIRECT约1.30GB)
 DOMAIN,orrin.20031104.xyz
 
-# ===== 梯子段(同步自tizi.list,44条,挂梯走emby策略组) =====
+# ===== 梯子段(同步自tizi.list,45条,挂梯走emby策略组) =====
 #rex模块
 DOMAIN-SUFFIX,chigua.com
 DOMAIN-SUFFIX,workers.dev
@@ -403,3 +403,6 @@ DOMAIN,eco.potdot.de
 
 #驭龍(服务器禁止直连,必须挂梯,不要挪直连表;主域名dragon.wybcs.work挂梯,精确DOMAIN匹配走emby策略组;播放流量同主域名,无单独播放域名;2026-12-31 Lau指定添加梯子表和tizizong总表梯子段,iPhone实测命中DOMAIN,dragon.wybcs.work,emby走香港节点,active播放连接下载约581.79MB且在涨,另有completed约28.32MB,未落FINAL;宸澄直连后缀已收窄为embycc.wybcs.work且同窗口命中DIRECT,收窄生效未抢驭龍,挂梯不依赖Loon表顺序)
 DOMAIN,dragon.wybcs.work
+
+#emby.ichinosekotomi.com(域名挂梯;2026-12-31 Lau指定添加梯子表和tizizong总表梯子段,精确DOMAIN匹配;服务器名/播放域名/实测待确认)
+DOMAIN,emby.ichinosekotomi.com
