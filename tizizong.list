@@ -300,7 +300,7 @@ DOMAIN,emby777.alien666.de5.net
 #米哈哈(主域名orrin.20031104.xyz直连,精确DOMAIN匹配;播放走国内CDN cmecloud.cn轮换域名,靠GEOIP,cn直连不加表;2026-12-30 Lau指定添加直连表和tizizong总表直连段,iPhone实测:刷新规则前曾落FINAL全球手动策略,刷新后命中DOMAIN,orrin.20031104.xyz,DIRECT走DIRECT主域名下载约6.92MB,播放大流量在ykj-eos-dg5-01.eos-dongguan-6.cmecloud.cn命中GEOIP,cn,DIRECT约1.30GB)
 DOMAIN,orrin.20031104.xyz
 
-#见手青(主域名au.vban.xyz直连试测;2027-01-01 Lau指定放直连表和tizizong总表直连段试,精确DOMAIN匹配;此前未入任何分流表落FINAL全球手动策略香港节点,主域名见4.32MB流量、无单独播放域名;直连实测待确认)
+#见手青(主域名au.vban.xyz直连;2027-01-01 Lau指定放直连表和tizizong总表直连段,精确DOMAIN匹配;iPhone实测命中DOMAIN,au.vban.xyz,DIRECT,播放大流量在主域名active约213.43MB,万岁爷确认播起来,无单独播放域名)
 DOMAIN,au.vban.xyz
 
 # ===== 梯子段(同步自tizi.list,46条,挂梯走emby策略组) =====
