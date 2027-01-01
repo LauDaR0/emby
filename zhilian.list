@@ -17,8 +17,8 @@ DOMAIN-SUFFIX,aemby.de
 #惊蛰(主域名emby.jingzhe.pro直连,后缀匹配直连)
 DOMAIN-SUFFIX,jingzhe.pro
 
-#Doubon/豆瓣(主域名onatoshi.114514.quest直连,播放大流量也在主域名,无单独播放域名;2026-12-28服务器掉了搁置,2026-12-30服务器修好后Rex实测直连播放通畅,播放流量涨到146.82MB约1.5-2MB/s,万岁爷确认屏幕播起来,不落FINAL)
-DOMAIN,onatoshi.114514.quest
+#豆瓣Doubon(主域名emby.doubon.cc直连;2027-01-01 Lau告知域名由onatoshi.114514.quest更换,精确DOMAIN匹配;旧域名2026-12-30实测直连通;新域名播放域名/实测待确认)
+DOMAIN,emby.doubon.cc
 
 #nya
 DOMAIN,emby.bangumi.ca
